@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{% assign sec = site.data.nav | where: "key", page.section | first %}
+<div class="doc-grid">
+<article class="article">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Docs</a>{% if sec and sec.url != page.url %}<span>/</span><a href="{{ sec.url | relative_url }}">{{ sec.title }}</a>{% endif %}<span>/</span><b>{{ page.title }}</b></nav>
+  <header class="doc-head">
+    {% if page.type %}<span class="kind">{{ page.type }}</span>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+    <div class="doc-meta">{% if page.time %}<span>{{ page.time }} read</span>{% endif %}<span>Updated {{ site.last_updated }}</span><a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View source</a></div>
+  </header>
+  <div class="prose">
+{{ content }}
+  </div>
+  {% include prevnext.html %}
+</article>
+<aside class="toc" aria-label="On this page">
+  <div class="toc-in">
+    <p class="toc-title">On this page</p>
+    <nav id="toc"></nav>
+    <a class="toc-top" href="#main">Back to top ↑</a>
+  </div>
+</aside>
+</div>

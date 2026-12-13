@@ -1,33 +1,66 @@
 # derikachia.com
 
-The online résumé and portfolio of **Derika Chia**, a technical education and content enablement leader. The site is written as product documentation.
+The portfolio of **Derika Chia**, a technical education and content enablement leader, built as a documentation site.
 
 **Live site:** https://derikachia.com
 
-## How the site is organized
+The site is maintained as docs-as-code. Every page is a Markdown topic file, navigation is defined as data, and GitHub Pages builds and publishes the site with Jekyll on every commit.
 
-The site follows the structure of a docs portal, so the information architecture is part of the portfolio.
+## Repository structure
 
-| Section | Docs type | What it covers |
-|---|---|---|
-| Overview | Landing page | Summary, profile config, key results |
-| Quick start | Get started | A five-minute path for hiring managers |
-| How I approach content problems | Concept | Four working principles |
-| Case study: Onboarding redesign | Tutorial | A five-step case study with an interactive example built on fictional content |
-| Results reference | Reference | Programs, what they do, and measured results |
-| Release notes | Reference | Work history, one release per role |
-| Specifications | Reference | Skills, tools, education |
-| Contact support | Support | How to get in touch |
+```
+.
+├── index.html                  # Home page
+├── start/                      # Get started
+│   ├── index.md                #   Section landing page (content browser)
+│   ├── quick-start.md          #   Quick start for hiring managers
+│   └── about.md
+├── concepts/                   # How I think: approach, AI, leadership
+├── case-studies/               # In-depth, step-by-step case studies
+│   ├── ai-adoption-framework.md
+│   └── onboarding-redesign.md
+├── projects/                   # Short project briefs
+├── reference/                  # Results, release notes, recognition, skills
+├── contact/
+├── _data/
+│   └── nav.yml                 # Single source for navigation, cards, and prev/next
+├── _layouts/                   # default, doc (topic), section (content browser)
+├── _includes/                  # Header, sidebar, footer, interactive examples
+├── assets/
+│   ├── css/site.css            # Design tokens and components
+│   ├── js/                     # Search, table of contents, interactive demos
+│   ├── img/                    # Headshot, social preview image, icons
+│   └── files/                  # Résumé (PDF)
+├── search.json                 # Search index, generated at build time
+├── _config.yml                 # Site settings
+└── CNAME                       # Custom domain
+```
 
-## How it's built
+## How it works
 
-- A single self-contained `index.html` with no build step or framework
-- Client-side search, a scrollspy sidebar, and an interactive onboarding demo in plain JavaScript
-- Hosted on GitHub Pages with a custom domain
-- Maintained as docs-as-code: every change is a commit
+| Need | Where it lives |
+|---|---|
+| Add or reorder a page in the navigation | `_data/nav.yml` |
+| Write or edit a topic | The Markdown file in its section folder |
+| Change the page template | `_layouts/doc.html` or `_layouts/section.html` |
+| Change colors, type, or components | `assets/css/site.css` |
+
+Each topic starts with front matter that sets its section, type, reading time, and lead paragraph:
+
+```yaml
+---
+section: case-studies
+title: Redesigning onboarding from the learner's seat
+type: Case study
+time: 7 min
+lead: One-sentence summary shown under the title.
+---
+```
+
+Section landing pages build their content browsers from `_data/nav.yml`, so a new topic appears in the header, the sidebar, its section, search, and the previous/next links when it's added to the navigation file.
 
 ## Content notice
 
-Case studies are generalized and contain no proprietary employer content. The interactive onboarding example uses fictional content.
+Case studies are generalized and contain no proprietary employer content. Interactive examples use fictional products, people, and data.
 
 © 2026 Derika Chia

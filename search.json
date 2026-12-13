@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /search.json
+search: false
+---
+{% assign n = 0 %}[{% for s in site.data.nav %}{% assign sp = site.pages | where: "url", s.url | first %}{% if n > 0 %},{% endif %}{% assign n = n | plus: 1 %}
+{"title":{{ s.title | jsonify }},"url":{{ s.url | relative_url | jsonify }},"section":"Section","description":{{ s.description | jsonify }},"body":{{ sp.content | strip_html | normalize_whitespace | jsonify }}}{% for p in s.pages %}{% assign doc = site.pages | where: "url", p.url | first %},
+{"title":{{ p.title | jsonify }},"url":{{ p.url | relative_url | jsonify }},"section":{{ s.title | jsonify }},"description":{{ p.description | jsonify }},"body":{{ doc.content | strip_html | normalize_whitespace | jsonify }}}{% endfor %}{% endfor %}
+]

@@ -1,0 +1,16 @@
+<aside class="sidenav" id="sidenav" aria-label="Documentation">
+  <div class="sidenav-head"><span>Documentation</span><button type="button" class="close-btn" aria-label="Close navigation" data-close-nav>&times;</button></div>
+  <a class="side-home{% if page.home %} on{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+  {% for s in site.data.nav %}
+  <div class="side-group{% if page.section == s.key %} current{% endif %}">
+    <a class="side-sec{% if page.url == s.url %} on{% endif %}" href="{{ s.url | relative_url }}"><i class="ico ico-{{ s.icon }}" aria-hidden="true"></i>{{ s.title }}</a>
+    {% if s.pages.size > 0 %}<ul>
+      {% for p in s.pages %}<li><a href="{{ p.url | relative_url }}"{% if page.url == p.url %} class="on" aria-current="page"{% endif %}>{{ p.title }}</a></li>
+      {% endfor %}</ul>{% endif %}
+  </div>
+  {% endfor %}
+  <div class="side-foot">
+    <a href="{{ site.resume | relative_url }}">Download résumé (PDF)</a>
+    <a href="https://github.com/{{ site.repository }}">View source on GitHub</a>
+  </div>
+</aside>

@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign sec = site.data.nav | where: "key", page.section | first %}
+<div class="section-wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Docs</a><span>/</span><b>{{ sec.title }}</b></nav>
+  <header class="doc-head">
+    <span class="kind">Section</span>
+    <h1>{{ page.title }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+  </header>
+  <div class="prose">
+{{ content }}
+  </div>
+  <div class="browser">
+    <div class="browser-bar"><span>{{ sec.pages.size }} topics in <code>{{ page.dir | remove_first: "/" }}</code></span><span class="muted">Each topic is its own Markdown file</span></div>
+    <div class="cards">
+    {% for p in sec.pages %}<a class="card" href="{{ p.url | relative_url }}">
+      <span class="kind">{{ p.type }} · {{ p.time }}</span>
+      <h2>{{ p.title }}</h2>
+      <p>{{ p.description }}</p>
+      <code class="file">{{ p.file }}</code>
+    </a>
+    {% endfor %}</div>
+  </div>
+  {% include prevnext.html %}
+</div>

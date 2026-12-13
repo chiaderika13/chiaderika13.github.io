@@ -1,0 +1,24 @@
+<div class="demo" id="demo">
+    <div class="demo-bar"><i></i><i></i><i></i><span>Onboarding Hub — Technical Writer (example)</span></div>
+    <div class="tabs" role="tablist" aria-label="Onboarding phases">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p0" id="t0">Start Here</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p1" id="t1">Phase 1 · Week 1</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2">Phase 2 · Days 2–30</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3">Phase 3 · Days 31–90</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0">
+      <p style="font-size:.93rem;margin-bottom:14px"><b>How documentation moves from request to release.</b> Each step lists the tools you'll use and the person to ask.</p>
+      <div class="flow">
+        <div class="node"><b>1. Intake</b><span class="chip t">Jira</span><br><span class="chip p">Docs lead</span></div>
+        <div class="node"><b>2. Research</b><span class="chip t">Confluence</span><span class="chip t">Slack</span><br><span class="chip p">Product SME</span></div>
+        <div class="node"><b>3. Draft</b><span class="chip t">GitHub branch</span><span class="chip t">Local preview</span><span class="chip t">Claude</span><br><span class="chip p">Writing mentor</span></div>
+        <div class="node"><b>4. Review</b><span class="chip t">Pull request</span><br><span class="chip p">Peer + SME</span></div>
+        <div class="node"><b>5. Publish</b><span class="chip t">CI build</span><span class="chip t">Docs site</span><br><span class="chip p">Release owner</span></div>
+      </div>
+      <div class="legend"><span class="chip t">Tool / environment</span> <span class="chip p">Go-to person</span></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden></div>
+    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden></div>
+    <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden></div>
+  </div>
+<p class="demo-note">Interactive example with fictional content. Change a module's status or open a knowledge check.</p>

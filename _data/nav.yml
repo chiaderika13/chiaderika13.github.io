@@ -1,0 +1,146 @@
+# Site navigation. Order here controls the header, sidebar,
+# section content browsers, and previous/next links.
+
+- key: start
+  title: Start here
+  url: /start/
+  icon: compass
+  description: The fastest path through the site, and who I am.
+  pages:
+    - title: Quick start for hiring managers
+      url: /start/quick-start/
+      file: start/quick-start.md
+      type: Get started
+      time: 2 min
+      description: A five-minute path to what matters most for your role.
+    - title: About me
+      url: /start/about/
+      file: start/about.md
+      type: Overview
+      time: 3 min
+      description: From classroom to content leadership, and what I'm looking for next.
+
+- key: concepts
+  title: Concepts
+  url: /concepts/
+  icon: bulb
+  description: The principles behind how I design content, use AI, and lead teams.
+  pages:
+    - title: How I approach content problems
+      url: /concepts/approach/
+      file: concepts/approach.md
+      type: Concept
+      time: 3 min
+      description: Four principles I apply to documentation, training, and enablement.
+    - title: How I use AI in content work
+      url: /concepts/ai-in-content-work/
+      file: concepts/ai-in-content-work.md
+      type: Concept
+      time: 4 min
+      description: People own the design and the quality bar; AI speeds up production.
+    - title: How I lead content teams
+      url: /concepts/leading-teams/
+      file: concepts/leading-teams.md
+      type: Concept
+      time: 4 min
+      description: Leading like a teacher, from hiring and onboarding to delivery under pressure.
+
+- key: case-studies
+  title: Case studies
+  url: /case-studies/
+  icon: book
+  description: In-depth, step-by-step accounts of problems I solved, with interactive examples.
+  pages:
+    - title: "AI adoption: from 0% to every goal met"
+      url: /case-studies/ai-adoption-framework/
+      file: case-studies/ai-adoption-framework.md
+      type: Case study
+      time: 8 min
+      description: How I defined, measured, and drove AI-assisted workflows across a 15-solution portfolio.
+    - title: Redesigning onboarding from the learner's seat
+      url: /case-studies/onboarding-redesign/
+      file: case-studies/onboarding-redesign.md
+      type: Case study
+      time: 7 min
+      description: Turning a checklist into a phased learning path with knowledge checks and visible progress.
+
+- key: projects
+  title: Projects
+  url: /projects/
+  icon: layers
+  description: Short briefs on programs I led, each with the problem, what I did, and the result.
+  pages:
+    - title: 10 releases in 60 days with 2 writers
+      url: /projects/ten-releases-in-sixty-days/
+      file: projects/ten-releases-in-sixty-days.md
+      type: Project brief
+      time: 2 min
+      description: Absorbing a 67% jump in release volume with no new headcount.
+    - title: Single-source content framework
+      url: /projects/single-source-framework/
+      file: projects/single-source-framework.md
+      type: Project brief
+      time: 2 min
+      description: Variable-based content and conditional publishing that cut development time by more than half.
+    - title: Implementation content pilot
+      url: /projects/implementation-content-pilot/
+      file: projects/implementation-content-pilot.md
+      type: Project brief
+      time: 2 min
+      description: Mapping content to implementation stages for customers, partners, and CS teams.
+    - title: Documentation deprecation hackathon
+      url: /projects/doc-deprecation-hackathon/
+      file: projects/doc-deprecation-hackathon.md
+      type: Project brief
+      time: 2 min
+      description: Archiving 40 of 61 out-of-support doc sets and writing the policy to keep it that way.
+    - title: Developer conference speaker program
+      url: /projects/speaker-program/
+      file: projects/speaker-program.md
+      type: Project brief
+      time: 2 min
+      description: Coaching external presenters from call for proposals to the stage.
+    - title: Delivering under pressure
+      url: /projects/delivering-under-pressure/
+      file: projects/delivering-under-pressure.md
+      type: Project brief
+      time: 2 min
+      description: A month of work in one week, and a full doc set published in under 48 hours.
+
+- key: reference
+  title: Reference
+  url: /reference/
+  icon: list
+  description: "Results, work history, recognition, and skills."
+  pages:
+    - title: Results reference
+      url: /reference/results/
+      file: reference/results.md
+      type: Reference
+      time: 2 min
+      description: Programs I've led, what each does, and the measured result.
+    - title: Release notes
+      url: /reference/release-notes/
+      file: reference/release-notes.md
+      type: Reference
+      time: 4 min
+      description: My work history, documented one release per role.
+    - title: Recognition
+      url: /reference/recognition/
+      file: reference/recognition.md
+      type: Reference
+      time: 3 min
+      description: What product managers, engineering leads, and directors say about working with me.
+    - title: Specifications
+      url: /reference/specifications/
+      file: reference/specifications.md
+      type: Reference
+      time: 1 min
+      description: Skills, tools, education, and community.
+
+- key: contact
+  title: Contact
+  url: /contact/
+  icon: chat
+  description: How to reach me.
+  pages: []

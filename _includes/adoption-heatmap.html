@@ -1,0 +1,10 @@
+<div class="demo" id="heatmap">
+<div class="demo-bar"><i></i><i></i><i></i><span>Month-over-month progress · Adoption as a percentage of goal (example)</span></div>
+<div class="heat-wrap">
+<div class="heat-ctl"><label for="month">Month</label><input type="range" id="month" min="0" max="7" value="0" step="1"><output id="monthOut" for="month">January</output><button type="button" class="btn" id="play">▶ Play Jan → Aug</button></div>
+<div class="heat-sum" id="heatSum" aria-live="polite"></div>
+<div class="heat" id="heatGrid"></div>
+<div class="heat-legend"><span><i style="background:#f6e3da"></i>0%</span><span><i style="background:#fbeed9"></i>1–69%</span><span><i style="background:#fbf3dd"></i>70–99%</span><span><i style="background:#e5f0e8"></i>100–119%</span><span><i style="background:#cfe6d7"></i>120%+</span><span><i style="background:#f3f1ec"></i>No release that month</span></div>
+</div>
+</div>
+<p class="demo-note">Interactive recreation with fictional product names and representative values. The real pattern was the same: four solutions at 0% in January, and every active solution at or above goal by August.</p>

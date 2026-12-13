@@ -1,0 +1,31 @@
+---
+section: projects
+title: "Developer conference speaker program"
+type: Project brief
+time: 2 min
+lead: I co-led the developer-driven session program at our annual developer conference from 2024 to 2026, from the call for proposals to the day of delivery.
+description: Coaching external presenters from call for proposals to the stage.
+---
+## The problem
+
+External developers had valuable stories to share but little support in shaping them into strong conference sessions.
+
+## What I did
+
+- Defined program requirements and ran the **call for presentations**.
+- Led selection, **coached 7 external presenters** through rehearsals and feedback in 2024, and coordinated day-of logistics across teams.
+- Designed the plan for an internal app to streamline the program in future years.
+
+## The result
+
+<div class="callout result" markdown="1">
+<span class="callout-title">Result</span>
+Presenters rated their overall experience **4.7 out of 5**.
+</div>
+
+> Your guidance… ensured presenters were well-prepared and felt confident sharing their expertise.
+> — Director of Community & Education
+
+## Related
+
+- [Recognition](/reference/recognition/)

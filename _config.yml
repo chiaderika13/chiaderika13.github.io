@@ -1,0 +1,33 @@
+# Site settings for derikachia.com
+# GitHub Pages builds this site with Jekyll automatically on every commit.
+
+title: Derika Chia
+tagline: Technical education & content enablement leader
+description: >-
+  Derika Chia builds the programs, teams, and AI workflows that help people
+  learn complex software and do the work well. Portfolio, written as documentation.
+url: "https://derikachia.com"
+baseurl: ""
+repository: chiaderika13/chiaderika13.github.io
+email: chiaderika@gmail.com
+linkedin: https://www.linkedin.com/in/derikachiagoni
+resume: /assets/files/DerikaChia_Resume_2026.pdf
+last_updated: December 2026
+
+permalink: pretty
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: doc
+
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - "*.zip"

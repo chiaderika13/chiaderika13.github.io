@@ -1,0 +1,14 @@
+<header class="topbar">
+  <button class="menu-btn" type="button" aria-label="Open navigation" aria-controls="sidenav" aria-expanded="false" data-open-nav><span></span><span></span><span></span></button>
+  <a class="logo" href="{{ '/' | relative_url }}"><span class="mark">DC</span><span class="logo-name">Derika Chia</span><span class="logo-docs">/ docs</span></a>
+  <nav class="topnav" aria-label="Sections">
+    {% for s in site.data.nav %}<a href="{{ s.url | relative_url }}"{% if page.section == s.key %} class="on" aria-current="true"{% endif %}>{{ s.title }}</a>{% endfor %}
+  </nav>
+  <div class="search" role="search">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search docs" aria-label="Search this site" autocomplete="off" data-index="{{ '/search.json' | relative_url }}">
+    <kbd>/</kbd>
+    <div class="results" id="searchResults" role="listbox" aria-label="Search results"></div>
+  </div>
+  <a class="btn btn-dark resume-btn" href="{{ site.resume | relative_url }}">Résumé</a>
+</header>

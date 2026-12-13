@@ -1,696 +1,80 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="theme-color" content="#f9f8f5">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Derika Chia — Documentation</title>
-<meta name="claude:search" content="An online résumé and portfolio presented as a product documentation site for a technical education and content enablement leader. Visitors search the docs, follow a Quick Start for hiring managers, read a featured onboarding-redesign case study with an interactive sample onboarding hub, and browse career release notes. Light docs-site layout with a sticky sidebar, callouts and code-style blocks, navy type and orange and gold accents.">
-<meta name="description" content="Derika Chia: technical education and content enablement leader. Her portfolio, written as documentation.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/sora@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/sora@5/700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/500.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css">
-<style>
-:root{
-  --bg:#f9f8f5; --side:#f3f1ec; --surface:#fff; --line:#e6e2d9; --line2:#d9d3c6;
-  --navy:#1c2a44; --ink-2:#4b5567; --muted:#737c8e;
-  --clay:#a8603b; --clay-soft:#f8ede6; --orange:#ec7a2d; --gold:#eeb238; --gold-soft:#fcf3dc;
-  --glow:linear-gradient(90deg,#f08a3e,#f2b840);
-  --head:"Sora",system-ui,sans-serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
-  color-scheme:light;
-}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto!important}}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--navy);font:16.5px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:var(--clay)}
-h1,h2,h3,h4{font-family:var(--head);font-weight:600;letter-spacing:-.02em;line-height:1.15;color:var(--navy);margin:0 0 .5em}
-p{margin:0 0 1em}
-code,.mono{font-family:var(--mono);font-size:.86em}
-:focus-visible{outline:2px solid var(--orange);outline-offset:2px;border-radius:4px}
-</style>
-</head>
-<body>
+---
+layout: default
+home: true
+title: Home
+description: Derika Chia builds the programs, teams, and AI workflows that help people learn complex software and do the work well. Portfolio, written as documentation.
+---
+<div class="home">
+<div class="home-in">
 
-<style>
-header.topbar{position:sticky;top:0;z-index:30;height:64px;background:rgba(249,248,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:20px;padding:0 24px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-family:var(--head);font-weight:600;white-space:nowrap}
-.mark{width:30px;height:30px;border-radius:8px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;position:relative;overflow:hidden}
-.mark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--glow)}
-.logo small{font-family:var(--sans);font-weight:500;color:var(--muted);font-size:.85rem}
-.ver{font-family:var(--mono);font-size:.72rem;padding:3px 8px;border-radius:999px;background:var(--gold-soft);color:#7d520b;border:1px solid #f0dca8;white-space:nowrap}
-.search{position:relative;margin-left:auto;width:min(340px,40vw)}
-.search input{width:100%;height:40px;border:1px solid var(--line2);border-radius:10px;background:var(--surface);padding:0 40px 0 36px;font:16px var(--sans);color:var(--navy)}
-.search input::placeholder{color:var(--muted)}
-.search svg{position:absolute;left:11px;top:12px}
-.search kbd{position:absolute;right:9px;top:9px;font:11px var(--mono);border:1px solid var(--line2);border-radius:5px;padding:2px 6px;color:var(--muted);background:var(--side)}
-.results{position:absolute;top:46px;left:0;right:0;background:var(--surface);border:1px solid var(--line2);border-radius:12px;box-shadow:0 18px 40px -20px rgba(28,42,68,.35);padding:6px;display:none;max-height:60vh;overflow:auto}
-.results.open{display:block}
-.results a{display:block;padding:9px 12px;border-radius:8px;text-decoration:none;color:var(--navy);font-size:.92rem}
-.results a span{display:block;color:var(--muted);font-size:.8rem}
-.results a:hover,.results a.sel{background:var(--gold-soft)}
-.results .none{padding:10px 12px;color:var(--muted);font-size:.9rem}
-.hire{height:40px;display:inline-flex;align-items:center;padding:0 16px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;white-space:nowrap}
-@media(max-width:860px){.logo small,.ver{display:none}.hire{display:none}.search{width:auto;flex:1}}
-</style>
-<header class="topbar">
-  <a class="logo" href="#overview"><span class="mark">DC</span>Derika Chia <small>/ docs</small></a>
-  <span class="ver" title="Current status">v2026 · open to new roles</span>
-  <div class="search" role="search">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#737c8e" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="Search the docs: try “AI” or “onboarding”" aria-label="Search this site" autocomplete="off">
-    <kbd>/</kbd>
-    <div class="results" id="results" role="listbox"></div>
-  </div>
-  <a class="hire" href="#contact">Contact support</a>
-</header>
-
-<style>
-.layout{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1320px;margin:0 auto}
-aside.side{position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto;border-right:1px solid var(--line);background:var(--side);padding:28px 18px 40px}
-.side h4{font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:22px 10px 6px}
-.side h4:first-child{margin-top:0}
-.side a{display:block;padding:7px 10px;border-radius:8px;color:var(--ink-2);text-decoration:none;font-size:.93rem;border-left:3px solid transparent}
-.side a:hover{color:var(--navy);background:rgba(255,255,255,.7)}
-.side a.on{background:var(--surface);color:var(--navy);font-weight:600;border-left-color:var(--orange);box-shadow:0 1px 0 var(--line)}
-.side .tagn{font-family:var(--mono);font-size:.7rem;color:var(--clay);margin-left:6px}
-main{padding:44px clamp(20px,5vw,72px) 0;max-width:940px}
-@media(max-width:960px){
-  .layout{grid-template-columns:1fr}
-  aside.side{position:sticky;top:64px;z-index:20;height:auto;display:flex;gap:4px;overflow-x:auto;padding:8px 12px;border-right:none;border-bottom:1px solid var(--line)}
-  .side h4{display:none}.side a{white-space:nowrap;flex:none;border-left:none;border-bottom:3px solid transparent;border-radius:6px}
-  .side a.on{border-bottom-color:var(--orange)}
-  html{scroll-padding-top:132px}
-}
-</style>
-<div class="layout">
-<aside class="side" aria-label="Documentation navigation">
-  <h4>Get started</h4>
-  <a href="#overview">Overview</a>
-  <a href="#quickstart">Quick start for hiring managers</a>
-  <h4>Concepts</h4>
-  <a href="#approach">How I approach content problems</a>
-  <h4>Tutorials</h4>
-  <a href="#case-study">Case study: Onboarding redesign<span class="tagn">featured</span></a>
-  <h4>Reference</h4>
-  <a href="#results">Results reference</a>
-  <a href="#release-notes">Release notes (experience)</a>
-  <a href="#specs">Specifications (skills &amp; tools)</a>
-  <h4>Support</h4>
-  <a href="#contact">Contact support</a>
-</aside>
-
-<main>
-<style>
-.crumbs{font-size:.85rem;color:var(--muted);margin-bottom:14px}
-.crumbs b{color:var(--navy);font-weight:500}
-.doc{padding-bottom:72px;margin-bottom:72px;border-bottom:1px solid var(--line)}
-.doc > h1{font-size:clamp(2.2rem,4.6vw,3.4rem);font-weight:700;line-height:1.05}
-.doc > h2{font-size:clamp(1.6rem,3vw,2.15rem)}
-.doc h3{font-size:1.2rem;margin-top:2.2em}
-.sub{color:var(--ink-2);font-size:1.15rem;max-width:62ch}
-.metaline{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.84rem;color:var(--muted);margin:18px 0 26px}
-.metaline span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:7px;vertical-align:middle}
-.prose{color:var(--ink-2)}
-.prose b{color:var(--navy)}
-.hl{background:linear-gradient(transparent 62%,rgba(242,184,64,.45) 62%,rgba(242,184,64,.45) 92%,transparent 92%)}
-.code{background:#1c2a44;color:#e8ebf2;border-radius:14px;overflow:hidden;margin:26px 0;font-family:var(--mono);font-size:.86rem;line-height:1.75;box-shadow:0 20px 40px -28px rgba(28,42,68,.6)}
-.code .fn{display:flex;justify-content:space-between;align-items:center;padding:9px 16px;background:#16213a;color:#9aa6bd;font-size:.78rem}
-.code .fn button{font:inherit;color:#c9d1e0;background:transparent;border:1px solid #33415f;border-radius:6px;padding:4px 10px;cursor:pointer;min-height:30px}
-.code pre{margin:0;padding:16px 18px;overflow-x:auto}
-.k{color:#f6b93b}.s{color:#ffb382}.c{color:#7f8aa3}.v{color:#9fd3c7}
-.glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
-.glance div{padding:18px 18px;border-right:1px solid var(--line)}
-.glance div:last-child{border-right:none}
-.glance b{display:block;font-family:var(--head);font-size:1.75rem;line-height:1.1}
-.glance b::after{content:"";display:block;width:24px;height:3px;border-radius:3px;background:var(--glow);margin:8px 0 6px}
-.glance span{font-size:.84rem;color:var(--ink-2);line-height:1.45;display:block}
-@media(max-width:720px){.glance{grid-template-columns:1fr 1fr}.glance div:nth-child(2){border-right:none}.glance div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-.adm{border:1px solid var(--line);border-left:4px solid var(--orange);background:var(--clay-soft);border-radius:0 12px 12px 0;padding:16px 18px;margin:22px 0;color:var(--ink-2);font-size:.96rem}
-.adm.tip{border-left-color:var(--gold);background:var(--gold-soft)}
-.adm.note{border-left-color:var(--navy);background:#eef1f6}
-.adm strong{display:flex;align-items:center;gap:8px;color:var(--navy);font-family:var(--head);font-weight:600;font-size:.92rem;margin-bottom:4px}
-.adm p:last-child{margin:0}
-</style>
-
-<section class="doc" id="overview" data-k="overview about summary derika chia leader">
-  <div class="crumbs">Docs / <b>Overview</b></div>
-  <h1>Derika Chia</h1>
-  <p class="sub">Technical education and content enablement leader. I build the programs, teams, and AI workflows that help people <span class="hl">learn complex software and do the work well</span>.</p>
-  <div class="metaline"><span>Round Rock, TX · open to remote</span><span>30 years in publishing, training, and documentation</span><span>Last updated December 2026</span></div>
-
-  <p class="prose">You're reading my résumé the way I'd write anything for a busy audience: as documentation. There's a quick start if you have a minute, concepts if you want to know how I think, a full tutorial-style case study, and reference pages for the details. <b>If the site is easy to use, that's my portfolio working.</b></p>
-
-  <div class="code" aria-label="Profile summary">
-    <div class="fn"><span>derika.config.yaml</span><button type="button" id="copyBtn">Copy</button></div>
-<pre id="cfg"><span class="k">role</span>: <span class="s">Senior Manager / Director, Content</span>
-<span class="k">focus</span>:
-  - <span class="s">technical education &amp; enablement</span>
-  - <span class="s">AI-powered content operations</span>
-  - <span class="s">documentation &amp; global team leadership</span>
-<span class="k">location</span>: <span class="s">Austin, TX area</span>   <span class="c"># remote: true</span>
-<span class="k">leads_like</span>: <span class="s">a teacher</span>      <span class="c"># makes room for others to grow, lead, and be seen</span>
-<span class="k">status</span>: <span class="v">available</span></pre>
-  </div>
-
-  <div class="glance" role="list">
-    <div role="listitem"><b>5 → 20</b><span>products in the solutions portfolio I owned</span></div>
-    <div role="listitem"><b>240</b><span>release-aligned doc sets, on time or early</span></div>
-    <div role="listitem"><b>50%+</b><span>less development time with single-sourcing</span></div>
-    <div role="listitem"><b>15 / 15</b><span>solutions met or beat AI adoption goals</span></div>
-  </div>
-</section>
-
-<style>
-.qs{counter-reset:q;display:grid;gap:14px;margin-top:22px}
-.qs a{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--navy);transition:border-color .2s,transform .2s}
-.qs a:hover{border-color:#ecc4a4;transform:translateX(3px)}
-.qs a::before{counter-increment:q;content:counter(q);width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--gold-soft);color:var(--clay);font-family:var(--head);font-weight:700}
-.qs b{display:block;font-family:var(--head);font-weight:600}
-.qs span{font-size:.9rem;color:var(--ink-2)}
-.qs i{font-style:normal;font-size:.8rem;color:var(--muted);white-space:nowrap}
-@media(max-width:560px){.qs i{display:none}.qs a{grid-template-columns:44px minmax(0,1fr)}}
-</style>
-<section class="doc" id="quickstart" data-k="quick start hiring manager recruiter summary minutes">
-  <div class="crumbs">Docs / Get started / <b>Quick start</b></div>
-  <h2>Quick start for hiring managers</h2>
-  <p class="prose">This takes about five minutes. Each step builds on the one before it.</p>
-  <div class="qs">
-    <a href="#approach"><div><b>Learn how I approach content problems</b><span>Four principles I apply to docs, training, and AI work.</span></div><i>1 min</i></a>
-    <a href="#case-study"><div><b>Try the featured case study</b><span>See how I diagnosed and redesigned an onboarding plan, with an interactive example.</span></div><i>3 min</i></a>
-    <a href="#results"><div><b>Scan the results reference</b><span>Measured outcomes from programs I've led.</span></div><i>1 min</i></a>
-    <a href="#contact"><div><b>Start a conversation</b><span>Email, LinkedIn, and my résumé in PDF.</span></div><i>now</i></a>
-  </div>
-  <div class="adm tip"><strong>✦ Tip</strong><p>Press <code>/</code> to search the site, the same way you would in a docs portal.</p></div>
-</section>
-
-<style>
-.concepts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
-.concepts div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
-.concepts h3{margin:0 0 .4em;font-size:1.08rem}
-.concepts p{margin:0;font-size:.95rem;color:var(--ink-2)}
-.concepts .n{font-family:var(--mono);font-size:.75rem;color:var(--clay);display:block;margin-bottom:8px}
-@media(max-width:620px){.concepts{grid-template-columns:1fr}}
-</style>
-<section class="doc" id="approach" data-k="approach concepts principles philosophy teacher learner process tools people measure">
-  <div class="crumbs">Docs / Concepts / <b>How I approach content problems</b></div>
-  <h2>How I approach content problems</h2>
-  <p class="prose">I started out as a high school math teacher, and it still shapes how I work. I look at content from the learner's side first, then design it so people can find their way through it, check what they know, and get somewhere useful.</p>
-  <div class="concepts">
-    <div><span class="n">concept 01</span><h3>Experience it as the user</h3><p>I go through the content the way a new user or new hire would, and note every point where the path breaks, branches, or goes quiet.</p></div>
-    <div><span class="n">concept 02</span><h3>Map process → tools → people</h3><p>Content works when it connects the steps of the work to the systems used for each step and the people who own them.</p></div>
-    <div><span class="n">concept 03</span><h3>Design for learning</h3><p>Phased structure, explicit dependencies, knowledge checks, and visible progress, so people know what to learn and can tell when they've learned it.</p></div>
-    <div><span class="n">concept 04</span><h3>Scale it and measure it</h3><p>Single-source frameworks, AI-assisted drafting with human review, and clear metrics keep the system working after launch.</p></div>
-  </div>
-  <div class="adm note"><strong>ⓘ Note</strong><p>On AI: <b>a person owns the design and the quality bar, and AI speeds up production.</b> Every AI workflow I build is human-reviewed by design.</p></div>
-</section>
-
-<style>
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:22px 0 8px;overflow:hidden}
-.facts div{padding:14px 16px;border-right:1px solid var(--line);font-size:.88rem;color:var(--ink-2)}
-.facts div:last-child{border-right:none}
-.facts dt{font-size:.75rem;font-weight:600;color:var(--clay);margin-bottom:2px}
-.facts dd{margin:0}
-@media(max-width:720px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:none}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
-@media(max-width:760px){.two{grid-template-columns:1fr}}
-ul.check{list-style:none;padding:0;margin:0;color:var(--ink-2)}
-ul.check li{padding-left:24px;position:relative;margin-bottom:.6em}
-ul.check li::before{content:"";position:absolute;left:0;top:.6em;width:9px;height:9px;border-radius:2px;background:var(--glow)}
-ul.check b{color:var(--navy)}
-.gaps{counter-reset:g;display:grid;gap:12px;margin-top:18px}
-.gap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.gap > div{padding:16px 18px;font-size:.93rem}
-.gap .p{color:var(--ink-2)}
-.gap .p b{display:block;color:var(--navy);font-family:var(--head);font-weight:600;margin-bottom:4px}
-.gap .p b::before{counter-increment:g;content:"Gap " counter(g) " · ";color:var(--clay)}
-.gap .f{background:#fbf6ee;border-left:1px dashed var(--line2);color:var(--navy)}
-.gap .f::before{content:"Fix";display:block;font-size:.75rem;font-weight:600;color:var(--orange);margin-bottom:4px}
-@media(max-width:640px){.gap{grid-template-columns:1fr}.gap .f{border-left:none;border-top:1px dashed var(--line2)}}
-.arch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
-.arch div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:.88rem;color:var(--ink-2)}
-.arch b{display:block;font-family:var(--head);font-weight:600;color:var(--navy);margin-bottom:4px}
-.arch .on{border-color:#f0c9a8;background:linear-gradient(160deg,#fdf1e6,#fff 70%)}
-@media(max-width:760px){.arch{grid-template-columns:1fr 1fr}}
-</style>
-<section class="doc" id="case-study" data-k="case study onboarding new hire training plan confluence claude ai redesign checklist knowledge checks mentors">
-  <div class="crumbs">Docs / Tutorials / <b>Case study: Onboarding redesign</b></div>
-  <h2>Redesigning a technical writer onboarding plan from the learner's seat</h2>
-  <p class="sub" style="font-size:1.05rem">A new technical writer's onboarding plan was organized, but it was mostly a checklist. In my first week I went through it as the new hire, diagnosed six structural gaps, and used AI to turn it into a phased, self-tracking learning path that connects the documentation process to the tools and people who support it.</p>
-  <dl class="facts">
-    <div><dt>My role</dt><dd>New-hire writer · learner, analyst, designer</dd></div>
-    <div><dt>Timeline</dt><dd>Diagnosis in 5 days; draft in one session</dd></div>
-    <div><dt>Tools</dt><dd>Confluence, Claude, Jira, GitHub</dd></div>
-    <div><dt>Deliverable</dt><dd>Draft Confluence onboarding hub</dd></div>
-  </dl>
-  <div class="adm note"><strong>ⓘ Note</strong><p>The original plan and the redesign belong to the employer, so this case study describes structure and approach only. The interactive example uses fictional content.</p></div>
-
-  <h3>Step 1. Assess the starting point</h3>
-  <div class="two">
-    <div>
-      <p class="prose">The plan was well intentioned and covered a lot. Tasks were grouped into Week 1, 30-day, and 90-day milestones, and the plan had three parts:</p>
-      <ul class="check">
-        <li><b>Setup checklist:</b> GitHub, Jira, Confluence, Claude, Slack, internal systems, and development environments.</li>
-        <li><b>Learning resources:</b> links to internal courses and documentation, about 80% of the plan.</li>
-        <li><b>People:</b> 1:1 introductions with each teammate to learn their role and areas of ownership.</li>
-      </ul>
-    </div>
-    <div class="adm" style="margin:0"><strong>⚠ The core problem</strong><p>By day five I had done a lot of setup and reading, but I still couldn't answer the question that mattered most: <em>how do the process, the tools, and the environments work together, and where do I create a draft?</em> When a new hire can't connect activity to understanding, the plan isn't working yet.</p></div>
-  </div>
-
-  <h3>Step 2. Diagnose the gaps</h3>
-  <p class="prose">I turned my experience into data. Each gap is something the plan's structure caused, paired with the design change that fixes it.</p>
-  <div class="gaps">
-    <div class="gap"><div class="p"><b>No visible progress</b>A long flat checklist made it hard to see what was done and what was left.</div><div class="f">A status selector on every module, with a progress bar for each phase.</div></div>
-    <div class="gap"><div class="p"><b>Hidden dependencies</b>Setup tasks depended on one another, but the order wasn't stated, so the new hire gets blocked and loses days.</div><div class="f">Sequenced setup modules, with prerequisites stated before each task.</div></div>
-    <div class="gap"><div class="p"><b>Tools without a process</b>Nothing linked the end-to-end documentation process to the tools and repositories behind each step.</div><div class="f">A Start Here tab with a process map that names the tools and the owner for each step.</div></div>
-    <div class="gap"><div class="p"><b>No way to check understanding</b>Apart from formal courses, neither the learner nor the manager could tell understanding from completed tasks.</div><div class="f">Learn → Assess → Answer Key built into every module.</div></div>
-    <div class="gap"><div class="p"><b>Timeline drift</b>Hands-on work could be pulled ahead of the plan, before the foundations were in place.</div><div class="f">Phase gates: drafting starts once the setup and process modules are complete.</div></div>
-    <div class="gap"><div class="p"><b>No named mentors</b>Questions went to one person, or didn't get asked at all.</div><div class="f">A named go-to person for each process step and tool, built into the process map.</div></div>
-  </div>
-
-  <h3>Step 3. Design with AI, owned by a person</h3>
-  <div class="two">
-    <div>
-      <p class="prose">I gave Claude, connected to Confluence, the original plan, my gap analysis, and a requirements brief written from the learner's point of view:</p>
-      <ul class="check">
-        <li>A phased plan, with each phase on its own tab</li>
-        <li>Knowledge checks in each module</li>
-        <li>A map connecting the process, the tools, and the people</li>
-        <li>A status indicator the learner can update</li>
-      </ul>
-    </div>
-    <p class="prose">I designed the structure, the learning model, and the requirements. The AI handled restructuring and first drafts, which turned days of reformatting into a working Confluence draft in a single session.</p>
-  </div>
-
-  <h3>Step 4. Build the solution</h3>
-  <div class="arch">
-    <div><b>Introduction</b>Why the plan exists, how it's organized, and how to track status.</div>
-    <div class="on"><b>Start Here</b>The end-to-end process, a flow diagram, and the tools and people for each step.</div>
-    <div><b>Phase tabs</b>Week 1 · Days 2–30 · Days 31–90, each a set of ordered modules.</div>
-    <div><b>Modules</b>Title · status · Learn · Assess · Answer Key.</div>
-  </div>
-  <p class="prose" style="margin-top:18px"><b>Try it:</b> this is an interactive example built with fictional content. Change a module's status or open a knowledge check.</p>
-
-<style>
-.demo{background:var(--surface);border:1px solid var(--line2);border-radius:16px;margin-top:16px;box-shadow:0 24px 50px -34px rgba(28,42,68,.4);overflow:hidden}
-.demo-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:var(--side);border-bottom:1px solid var(--line);font-size:.8rem;color:var(--muted)}
-.demo-bar i{width:10px;height:10px;border-radius:50%;background:#d9d4c9}
-.demo-bar i:first-child{background:var(--orange)}.demo-bar i:nth-child(2){background:var(--gold)}
-.demo-bar span{margin-left:6px}
-.tabs{display:flex;gap:2px;padding:4px 12px 0;border-bottom:1px solid var(--line);overflow-x:auto}
-.tab{appearance:none;border:none;background:none;font:inherit;font-size:.88rem;font-weight:600;color:var(--muted);padding:12px;min-height:44px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
-.tab:hover{color:var(--navy)}
-.tab[aria-selected="true"]{color:var(--navy);border-bottom-color:var(--orange)}
-.panel{padding:22px;color:var(--ink-2)}
-.panel[hidden]{display:none}
-.panel b{color:var(--navy)}
-.flow{display:flex;overflow-x:auto;padding-bottom:6px}
-.node{flex:1;min-width:128px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:.8rem;position:relative;margin-right:22px}
-.node:last-child{margin-right:0}
-.node:not(:last-child)::after{content:"→";position:absolute;right:-17px;top:50%;transform:translateY(-50%);color:var(--orange);font-weight:700}
-.node b{display:block;font-size:.9rem;margin-bottom:6px}
-.chip{display:inline-block;font-size:.72rem;padding:3px 8px;border-radius:999px;margin:3px 3px 0 0}
-.chip.t{background:#eef1f6;color:var(--navy)}
-.chip.p{background:var(--gold-soft);color:#7d520b}
-.legend{font-size:.8rem;color:var(--muted);margin-top:12px}
-.progress{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-size:.86rem}
-.bar{flex:1;height:8px;background:#ece8df;border-radius:99px;overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:var(--glow);transition:width .35s}
-table.mods{width:100%;border-collapse:collapse;font-size:.88rem}
-table.mods th{text-align:left;font-size:.78rem;color:var(--muted);font-weight:600;padding:8px;border-bottom:1px solid var(--line)}
-table.mods td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-table.mods select{font:inherit;font-size:16px;padding:5px 8px;border-radius:8px;border:1px solid var(--line2);background:var(--surface);color:var(--navy);min-height:40px}
-select.s-done{background:var(--gold-soft)!important;border-color:var(--gold)!important}
-select.s-prog{background:var(--clay-soft)!important;border-color:#e3b596!important}
-.pre{font-size:.76rem;color:var(--muted)}
-details summary{cursor:pointer;font-weight:600;font-size:.85rem;color:var(--clay);min-height:26px}
-details p,details ol{font-size:.85rem;color:var(--ink-2);margin:4px 0 10px}
-details ol{padding-left:18px}
-@media(max-width:700px){table.mods thead{display:none}table.mods,table.mods tbody,table.mods tr,table.mods td{display:block;width:100%}table.mods td{border-bottom:none;padding:5px 0}table.mods tr{border-bottom:1px solid var(--line);padding:10px 0}}
-</style>
-  <div class="demo" id="demo">
-    <div class="demo-bar"><i></i><i></i><i></i><span>Onboarding Hub — Technical Writer (example)</span></div>
-    <div class="tabs" role="tablist" aria-label="Onboarding phases">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="p0" id="t0">Start Here</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="p1" id="t1">Phase 1 · Week 1</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2">Phase 2 · Days 2–30</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3">Phase 3 · Days 31–90</button>
-    </div>
-    <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0">
-      <p style="font-size:.93rem;margin-bottom:14px"><b>How documentation moves from request to release.</b> Each step lists the tools you'll use and the person to ask.</p>
-      <div class="flow">
-        <div class="node"><b>1. Intake</b><span class="chip t">Jira</span><br><span class="chip p">Docs lead</span></div>
-        <div class="node"><b>2. Research</b><span class="chip t">Confluence</span><span class="chip t">Slack</span><br><span class="chip p">Product SME</span></div>
-        <div class="node"><b>3. Draft</b><span class="chip t">GitHub branch</span><span class="chip t">Local preview</span><span class="chip t">Claude</span><br><span class="chip p">Writing mentor</span></div>
-        <div class="node"><b>4. Review</b><span class="chip t">Pull request</span><br><span class="chip p">Peer + SME</span></div>
-        <div class="node"><b>5. Publish</b><span class="chip t">CI build</span><span class="chip t">Docs site</span><br><span class="chip p">Release owner</span></div>
-      </div>
-      <div class="legend"><span class="chip t">Tool / environment</span> <span class="chip p">Go-to person</span></div>
-    </div>
-    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden></div>
-    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden></div>
-    <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden></div>
-  </div>
-
-  <h3>Step 5. Measure the impact</h3>
-  <div class="two">
-    <ul class="check">
-      <li><b>Faster time to first draft:</b> the new hire knows which environment to use and who to ask.</li>
-      <li><b>Fewer blocked days:</b> ordered setup removes access and dependency loops.</li>
-      <li><b>Understanding you can see:</b> knowledge checks give the learner and the manager a shared view of readiness.</li>
-      <li><b>Less load on the manager:</b> named mentors spread out the questions.</li>
-    </ul>
-    <div class="adm tip" style="margin:0"><strong>✦ How I'd measure it</strong><p>Days to first merged draft · blocked or re-requested access tickets · knowledge-check scores by phase · new-hire confidence at days 5, 30, and 90 · manager time spent on onboarding questions.</p></div>
-  </div>
-  <div class="adm note"><strong>ⓘ Related</strong><p>I used the same approach to build the writer ramp at Appian, which combined squad rotations with Engineering, 1:1 mentorship, and project-based assessments. See <a href="#results">Results reference</a>.</p></div>
-</section>
-
-<style>
-.rtable{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.92rem;margin-top:20px}
-.rtable th{text-align:left;font-size:.78rem;font-weight:600;color:var(--muted);background:var(--side);padding:11px 16px;border-bottom:1px solid var(--line)}
-.rtable td{padding:14px 16px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2)}
-.rtable tr:first-child td{border-top:none}
-.rtable td:first-child{color:var(--navy);font-weight:600;width:30%}
-.rtable td:first-child small{display:block;font-weight:500;color:var(--clay);font-size:.78rem;margin-top:2px}
-.rtable td:last-child{width:28%;color:var(--navy)}
-.rtable td:last-child b{font-family:var(--head);font-weight:600;background:linear-gradient(transparent 60%,rgba(242,184,64,.42) 60%)}
-@media(max-width:700px){.rtable thead{display:none}.rtable,.rtable tbody,.rtable tr,.rtable td{display:block;width:100%!important}.rtable td{border-top:none;padding:4px 16px}.rtable tr{border-top:1px solid var(--line);padding:12px 0}.rtable tr:first-child{border-top:none}}
-</style>
-<section class="doc" id="results" data-k="results reference outcomes metrics ai kiro gitlab single source team hiring ux governance devcon fireeye jira micron training">
-  <div class="crumbs">Docs / Reference / <b>Results reference</b></div>
-  <h2>Results reference</h2>
-  <p class="prose">Programs I've led, what each one does, and the measured result. These describe scope and outcomes without sharing proprietary material.</p>
-  <table class="rtable">
-    <thead><tr><th>Program</th><th>What it does</th><th>Result</th></tr></thead>
-    <tbody>
-      <tr><td>Kiro steering-file framework<small>AI content automation · Appian</small></td><td>Covers 20+ content types and moves release notes, solution overviews, and install guides to AI-drafted, human-reviewed content.</td><td><b>15 of 15</b> solutions met or beat adoption goals by Aug 2026, up from 4 at 0% in January</td></tr>
-      <tr><td>Release-aligned content operations<small>Portfolio growth · Appian</small></td><td>A quarterly release roadmap that gave leadership visibility into capacity and delivery risk.</td><td><b>5 → 20 products</b> and <b>240 doc sets</b>, on time or early, often as the sole writer</td></tr>
-      <tr><td>Single-source GitLab framework<small>Content efficiency · Appian</small></td><td>Conditional publishing that ended manual copy-and-paste across three financial services repositories.</td><td><b>50%+</b> less development time</td></tr>
-      <tr><td>Hiring and a structured writer ramp<small>Team building · Appian</small></td><td>Hired 4 writers in India with no recruiter; ramp built on squad rotations, 1:1 mentorship, and project-based assessments.</td><td>Junior writers grew into <b>confident contributors</b></td></tr>
-      <tr><td>UX content standards as code<small>Governance · Appian</small></td><td>A shared consult template, standards migrated to Markdown in GitLab, and automated checks with a Kiro steering file.</td><td><b>13 standards</b> migrated, with traceable automated updates</td></tr>
-      <tr><td>Government procurement learning library<small>Cross-functional enablement · Appian</small></td><td>Led Customer Success, Training, Product, and Information Development to map implementation-stage learner journeys.</td><td><b>4 functions</b> aligned on one library</td></tr>
-      <tr><td>DevCon developer-led sessions<small>Community · Appian World, 2024–2026</small></td><td>Co-led the program from the call for submissions through session delivery.</td><td><b>4.7 / 5</b> presenter satisfaction</td></tr>
-      <tr><td>Documentation release tracking<small>Release readiness · FireEye</small></td><td>Custom Jira workflows and dashboards for doc bugs, milestones, and readiness across concurrent product lines.</td><td><b>Release readiness</b> visible across products</td></tr>
-      <tr><td>Site Process Training Program<small>Training launch · Micron</small></td><td>Instructor-led and self-paced DRAM and NAND process training, managed in the LMS.</td><td><b>1,400</b> trained, <b>1,000+</b> clock hours in year one</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<style>
-.rel{position:relative;margin-top:26px}
-.rn{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;padding:26px 0;border-top:1px solid var(--line)}
-.rn:first-child{border-top:none;padding-top:0}
-.rn .vv{font-family:var(--mono);font-size:.82rem;color:var(--navy)}
-.rn .vv b{display:inline-block;padding:3px 9px;border-radius:7px;background:var(--navy);color:#fff;font-weight:400;margin-bottom:6px}
-.rn:first-child .vv b{background:var(--glow);color:var(--navy)}
-.rn .vv span{display:block;color:var(--muted);font-family:var(--sans);font-size:.82rem}
-.rn h3{margin:0 0 2px;font-size:1.22rem}
-.rn .org{color:var(--clay);font-weight:600;font-size:.92rem}
-.rn .about{font-size:.86rem;color:var(--muted);margin:4px 0 10px}
-.rn .roles{font-size:.9rem;color:var(--navy);margin-bottom:10px}
-.rn ul{list-style:none;padding:0;margin:0;font-size:.93rem;color:var(--ink-2)}
-.rn li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px;margin-bottom:6px}
-.lbl{font-size:.72rem;font-weight:600;text-align:center;border-radius:6px;padding:2px 0;height:fit-content;margin-top:3px}
-.lbl.add{background:#e8f2ec;color:#2f6b47}.lbl.imp{background:var(--gold-soft);color:#7d520b}.lbl.lead{background:#eef1f6;color:var(--navy)}.lbl.ship{background:var(--clay-soft);color:var(--clay)}
-@media(max-width:640px){.rn{grid-template-columns:1fr;gap:8px}.rn li{grid-template-columns:1fr;gap:2px}.lbl{width:fit-content;padding:2px 8px}}
-</style>
-<section class="doc" id="release-notes" data-k="release notes experience work history appian fireeye digital signal micron teacher fauquier holt rinehart winston">
-  <div class="crumbs">Docs / Reference / <b>Release notes</b></div>
-  <h2>Release notes</h2>
-  <p class="prose">My career, documented the way I'd document a product: one release per role, newest first.</p>
-  <div class="rel">
-    <div class="rn">
-      <div class="vv"><b>v6.0</b><span>2019 – 2026</span></div>
-      <div>
-        <h3>Manager, Information Development</h3>
-        <div class="org">Appian · McLean, VA (remote)</div>
-        <p class="about">AI-powered process automation platform for large organizations.</p>
-        <p class="roles">Technical Mentor (Manager), 2022–2024 · Senior Information Developer, 2019–2022</p>
-        <ul>
-          <li><span class="lbl lead">Led</span>Documentation and enablement for 20 industry solutions across government procurement, insurance, financial services, and case management</li>
-          <li><span class="lbl add">Added</span>An AI content framework in Kiro covering 20+ content types; all 15 active solutions met or beat their goals</li>
-          <li><span class="lbl imp">Improved</span>Development time by more than 50% with single-source publishing in GitLab</li>
-          <li><span class="lbl ship">Shipped</span>240 release-aligned doc sets as the portfolio grew from 5 to 20 products</li>
-          <li><span class="lbl add">Added</span>A team of 4 writers in India, hired without a recruiter, partnered with 8 product managers</li>
-          <li><span class="lbl lead">Led</span>The naming process for Appian's industry solutions, and internal talks on UX content and AI automation</li>
-        </ul>
-      </div>
-    </div>
-    <div class="rn">
-      <div class="vv"><b>v5.0</b><span>2016 – 2019</span></div>
-      <div>
-        <h3>Staff Technical Writer / Documentation Lead</h3>
-        <div class="org">FireEye · Reston, VA</div>
-        <p class="about">Cybersecurity company serving 7,700+ customers, including more than half of the Forbes Global 2000. Its products business is now part of Trellix.</p>
-        <p class="roles">Senior Technical Writer / Product Owner, 2016–2017</p>
-        <ul>
-          <li><span class="lbl lead">Led</span>Documentation for the IA Series, PX Series, FireEye as a Service, and Endpoint Security Agent</li>
-          <li><span class="lbl ship">Shipped</span>Complete suites for enterprise clients, from release notes to deployment and administration guides</li>
-          <li><span class="lbl add">Added</span>Custom Jira workflows and dashboards for doc bugs, milestones, and release readiness</li>
-        </ul>
-      </div>
-    </div>
-    <div class="rn">
-      <div class="vv"><b>v4.0</b><span>2013 – 2015</span></div>
-      <div>
-        <h3>Senior Technical Communicator</h3>
-        <div class="org">Digital Signal Corporation · Chantilly, VA</div>
-        <p class="about">Developer of long-range 3D facial recognition systems for government and commercial security clients.</p>
-        <ul>
-          <li><span class="lbl lead">Led</span>Training and documentation for 2D/3D facial recognition systems, from needs analysis to instructional content</li>
-          <li><span class="lbl ship">Shipped</span>A 40-hour safety training program aligned with OSHA construction, fall protection, and electrical standards</li>
-          <li><span class="lbl imp">Improved</span>Release accuracy by delivering training and docs with each hardware and software release</li>
-        </ul>
-      </div>
-    </div>
-    <div class="rn">
-      <div class="vv"><b>v3.0</b><span>2004 – 2009</span></div>
-      <div>
-        <h3>Technical Training Specialist II/III · Program Manager</h3>
-        <div class="org">Micron Technology · Manassas, VA</div>
-        <p class="about">Memory and storage manufacturer making DRAM, NAND, and NOR chips. (2004–2006, 2008–2009)</p>
-        <ul>
-          <li><span class="lbl ship">Shipped</span>The site Process Training Program: 1,400 people trained, 1,000+ clock hours, 232 learning events in year one</li>
-          <li><span class="lbl lead">Led</span>Deliverables, metrics, risk analysis, quarterly needs analyses, and LMS course management</li>
-        </ul>
-      </div>
-    </div>
-    <div class="rn">
-      <div class="vv"><b>v2.0</b><span>2001 – 2004</span></div>
-      <div>
-        <h3>Lead High School Math Teacher</h3>
-        <div class="org">Fauquier High School · Warrenton, VA</div>
-        <ul><li><span class="lbl add">Added</span>The foundation for everything since: plan around how people learn, and check understanding instead of assuming it</li></ul>
-      </div>
-    </div>
-    <div class="rn">
-      <div class="vv"><b>v1.0</b><span>1996 – 1999</span></div>
-      <div>
-        <h3>Project Editor, General Chemistry &amp; Physical Science</h3>
-        <div class="org">Holt, Rinehart &amp; Winston · Austin, TX</div>
-        <ul><li><span class="lbl ship">Shipped</span>Science textbooks: my first release in educational content</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
-@media(max-width:860px){.spec{grid-template-columns:1fr}}
-.spec > div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
-.spec h3{font-size:1rem;margin:0 0 8px}
-.pill{display:inline-block;background:var(--bg);border:1px solid var(--line);color:var(--ink-2);border-radius:7px;padding:3px 9px;font-size:.8rem;margin:4px 4px 0 0}
-.spec ul{list-style:none;padding:0;margin:0;font-size:.9rem;color:var(--ink-2)}
-.spec li{margin-bottom:.8em}
-.spec li b{display:block;color:var(--navy)}
-</style>
-<section class="doc" id="specs" data-k="specifications skills tools education degree chemistry english instructional design wgu community mentorship">
-  <div class="crumbs">Docs / Reference / <b>Specifications</b></div>
-  <h2>Specifications</h2>
-  <p class="prose">Supported skills, compatible tools, and credentials.</p>
-  <div class="spec">
-    <div><h3>Skills</h3>
-      <span class="pill">Enablement strategy &amp; roadmapping</span><span class="pill">Learning path &amp; curriculum design</span><span class="pill">Instructional design</span><span class="pill">Partner &amp; customer enablement</span><span class="pill">AI content automation</span><span class="pill">Release-aligned content ops</span><span class="pill">Team building &amp; hiring</span><span class="pill">Cross-functional influence</span><span class="pill">Docs-as-code</span><span class="pill">Executive reporting &amp; metrics</span><span class="pill">Onboarding programs</span>
-    </div>
-    <div><h3>Tools</h3>
-      <span class="pill">Kiro</span><span class="pill">Claude</span><span class="pill">Gemini</span><span class="pill">NotebookLM</span><span class="pill">ChatGPT</span><span class="pill">Scribe</span><span class="pill">GitLab</span><span class="pill">GitHub</span><span class="pill">VS Code</span><span class="pill">Markdown</span><span class="pill">Liquid</span><span class="pill">MadCap Flare</span><span class="pill">Jira</span><span class="pill">Confluence</span><span class="pill">Adobe InDesign, Illustrator, Photoshop</span><span class="pill">Google Workspace</span><span class="pill">Microsoft 365</span>
-    </div>
-    <div><h3>Education &amp; community</h3>
-      <ul>
-        <li><b>B.S., Chemistry &amp; English</b>Huston-Tillotson University, Austin, TX</li>
-        <li><b>Instructional Design, 30 credit hours</b>Western Governors University</li>
-        <li><b>Appian Management Program</b>Completed 2023</li>
-        <li><b>Community</b>AppianWOMEN Mentorship (2022–2023) · WomenTech Network (2023–2024) · Write the Docs Portland (2022)</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<style>
-#contact{border-bottom:none;margin-bottom:0}
-.support{background:radial-gradient(600px 300px at 100% 0%,rgba(242,184,64,.25),transparent 65%),#fdf6ec;border:1px solid #f1dcc3;border-radius:18px;padding:32px}
-.support h2{margin-bottom:.3em}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;font-weight:600;font-size:.94rem;text-decoration:none;border:1px solid var(--line2);background:var(--surface);color:var(--navy);transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn.main{background:var(--navy);color:#fff;border-color:var(--navy)}
-.addr{font-size:.9rem;color:var(--ink-2);margin:14px 0 0}
-.helpful{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line);font-size:.93rem;color:var(--ink-2)}
-.helpful button{font:inherit;font-size:.88rem;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:var(--surface);color:var(--navy);cursor:pointer}
-.helpful button:hover{border-color:var(--orange)}
-#hmsg{flex-basis:100%;margin:4px 0 0;color:var(--navy)}
-footer{padding:28px 0 48px;font-size:.82rem;color:var(--muted)}
-</style>
-<section class="doc" id="contact" data-k="contact support email linkedin resume pdf hire">
-  <div class="crumbs">Docs / Support / <b>Contact support</b></div>
-  <div class="support">
-    <h2>Contact support</h2>
-    <p class="prose" style="margin:0;max-width:60ch">I'm looking for Senior Manager or Director roles in technical education, documentation, and content enablement, in the Austin area or remote. If your team needs onboarding that ramps people up, documentation that scales, or a practical AI content strategy, let's talk.</p>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Technical education &amp; content enablement leader</div>
+    <h1>I build programs that help people <span class="hl">learn the work</span> and do it well.</h1>
+    <p class="lead">For 30 years I've moved between the classroom, the training room, and the documentation team. Today I lead writing teams, design enablement programs, and build AI workflows with human review that help customers and partners adopt complex enterprise software.</p>
+    <p class="lead" style="font-size:1rem">This portfolio is written as documentation. If it's easy to find your way around, that's the work speaking for itself.</p>
     <div class="btns">
-      <a class="btn main" href="mailto:chiaderika@gmail.com">Email me</a>
-      <a class="btn" href="https://www.linkedin.com/in/derikachiagoni">LinkedIn</a>
-      <a class="btn" href="DerikaChia_Resume_2026.pdf">Résumé (PDF)</a>
-    </div>
-    <p class="addr">chiaderika@gmail.com · linkedin.com/in/derikachiagoni</p>
-    <div class="helpful">
-      <span>Was this page helpful?</span>
-      <button type="button" data-h="yes">Yes</button>
-      <button type="button" data-h="no">Not yet</button>
-      <p id="hmsg" aria-live="polite"></p>
+      <a class="btn btn-dark" href="{{ '/start/quick-start/' | relative_url }}">Quick start for hiring managers</a>
+      <a class="btn" href="{{ '/case-studies/' | relative_url }}">Read the case studies</a>
     </div>
   </div>
-  <footer>© 2026 Derika Chia. Case studies are generalized and contain no proprietary employer content. Built and maintained as docs-as-code.</footer>
+  <div class="profile">
+    <div class="profile-photo"><img src="{{ '/assets/img/derika-chia.jpg' | relative_url }}" alt="Portrait of Derika Chia, smiling, in a navy blazer and orange blouse" width="640" height="800"></div>
+    <div class="profile-body">
+      <b>Derika Chia</b>
+      <span>Round Rock, Texas · open to remote</span>
+<pre><span class="k">role</span>: <span class="s">Sr. Manager / Director, Content</span>
+<span class="k">leads_like</span>: <span class="s">a teacher</span>
+<span class="k">status</span>: <span class="v">available</span>  <span class="c"># let's talk</span></pre>
+    </div>
+  </div>
 </section>
-</main>
+
+<section class="band" aria-labelledby="h-results">
+  <div class="band-head"><h2 id="h-results">Results at a glance</h2><a href="{{ '/reference/results/' | relative_url }}">Full results reference →</a></div>
+  <div class="stats">
+    <div><b>15 / 15</b><span>solutions met or beat their AI adoption goals, up from 4 at 0%</span></div>
+    <div><b>5 → 20</b><span>products in the documentation portfolio I owned</span></div>
+    <div><b>50%+</b><span>less development time with a single-source framework</span></div>
+    <div><b>10 in 60</b><span>releases shipped in 60 days with a team of 2 writers</span></div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-feat">
+  <div class="band-head"><h2 id="h-feat">Featured case studies</h2><a href="{{ '/case-studies/' | relative_url }}">All case studies →</a></div>
+  <div class="feature">
+    <a class="feat dark" href="{{ '/case-studies/ai-adoption-framework/' | relative_url }}">
+      <span class="kind">Case study · AI content operations</span>
+      <h3>AI adoption: from 0% to every goal met</h3>
+      <p>How I defined what "using AI" means for each content type, measured it monthly across 15 solutions, and gave writers the steering files to get there.</p>
+      <div class="big"><div><b>4 → 0</b>solutions at 0%</div><div><b>15 / 15</b>goals met by August</div></div>
+      <span class="go">Read the case study →</span>
+    </a>
+    <a class="feat" href="{{ '/case-studies/onboarding-redesign/' | relative_url }}">
+      <span class="kind">Case study · Onboarding &amp; enablement</span>
+      <h3>Redesigning onboarding from the learner's seat</h3>
+      <p>I diagnosed six gaps in a new-hire plan during my first week, then used AI to rebuild it as a phased learning path with knowledge checks and visible progress.</p>
+      <div class="big"><div><b>6</b>structural gaps fixed</div><div><b>1</b>session to a working draft</div></div>
+      <span class="go">Read the case study →</span>
+    </a>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-browse">
+  <div class="band-head"><h2 id="h-browse">Browse the documentation</h2><a href="https://github.com/{{ site.repository }}">View the source on GitHub →</a></div>
+  <div class="sec-cards">
+    {% for s in site.data.nav %}<a class="sec-card" href="{{ s.url | relative_url }}"><span class="ib"><i class="ico ico-{{ s.icon }}" aria-hidden="true"></i></span><div><b>{{ s.title }}</b><span>{{ s.description }}</span>{% if s.pages.size > 0 %}<small>{{ s.pages.size }} topics</small>{% endif %}</div></a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-said">
+  <div class="band-head"><h2 id="h-said">What colleagues say</h2><a href="{{ '/reference/recognition/' | relative_url }}">More recognition →</a></div>
+  <div class="hq">
+    <blockquote class="quote"><p>I trust Derika to always have the user and customer in mind when we are thinking through how best to teach someone about our solution.</p><footer><b>Product Manager</b> · performance review feedback</footer></blockquote>
+    <blockquote class="quote"><p>With only one week to complete a task that typically takes a month, she spearheaded the effort across three different teams… ensuring a successful and timely delivery.</p><footer><b>Product Manager</b> · peer recognition</footer></blockquote>
+  </div>
+</section>
+
 </div>
-
-<script>
-{
-  /* ----- onboarding demo ----- */
-  const phases = {
-    p1:{title:"Phase 1 · Week 1 — Access, orientation, and the big picture",mods:[
-      {t:"1.1 Request core accounts (in this order)",pre:"Prerequisite: none",learn:"Request SSO first, then Slack and Confluence, then Jira and GitHub. GitHub access is granted through your SSO group, so requesting it early just creates a duplicate ticket.",q:["Which account must be active before you request GitHub?","Where do you check the status of an access request?"],a:["SSO group membership.","The IT service desk queue in Jira."]},
-      {t:"1.2 Set up your local docs environment",pre:"Prerequisite: 1.1 complete",learn:"Clone the docs repository, install the site generator, and run a local preview. This is where you'll create every draft.",q:["Where do you create a new draft: the main branch or a feature branch?","What command previews the site locally?"],a:["Always a feature branch named for the Jira ticket.","The preview command in the repo README."]},
-      {t:"1.3 Walk the documentation process",pre:"Prerequisite: read the Start Here tab",learn:"Follow one finished ticket from intake to publish and note the tool and owner at each step.",q:["Who approves technical accuracy?","What triggers a publish?"],a:["The product SME assigned to the ticket.","Merging an approved pull request to main runs the CI build."]},
-      {t:"1.4 Meet your mentors",pre:"Prerequisite: none",learn:"30-minute 1:1s with your writing mentor, tooling mentor, and product SME. Bring your questions from 1.3.",q:["Who do you ask about a failed build?"],a:["Your tooling mentor (see Start Here)."]}
-    ]},
-    p2:{title:"Phase 2 · Days 2–30 — Guided practice",mods:[
-      {t:"2.1 Style guide and content standards",pre:"Prerequisite: Phase 1 complete",learn:"Read the style guide and terminology list, then compare two published topics against it.",q:["Which term list wins if the style guide and the product UI disagree?"],a:["The product UI; flag the difference to your docs lead."]},
-      {t:"2.2 First guided draft",pre:"Prerequisite: 2.1",learn:"Take a small, low-risk ticket. Draft on a branch, preview locally, and open a pull request with your writing mentor as reviewer.",q:["What must a pull request description include?"],a:["The Jira link, a summary of changes, and preview screenshots."]},
-      {t:"2.3 Using AI in the docs workflow",pre:"Prerequisite: 2.2",learn:"Use the team's prompts and steering files to generate an outline, then verify every technical claim against the product.",q:["Who is accountable for accuracy in AI-assisted drafts?"],a:["The writer, always."]}
-    ]},
-    p3:{title:"Phase 3 · Days 31–90 — Independent ownership",mods:[
-      {t:"3.1 Own a feature area",pre:"Prerequisite: Phase 2 complete",learn:"Take ownership of one feature area's documentation, including release notes and maintenance.",q:["When do you join the feature team's planning meetings?"],a:["From sprint planning onward, so docs are scoped with the feature."]},
-      {t:"3.2 Improve something",pre:"Prerequisite: 3.1",learn:"Pick one gap you noticed during onboarding and propose a fix to the hub.",q:["Where do you submit onboarding improvements?"],a:["As a comment or pull request on this hub, tagged to the docs lead."]}
-    ]}
-  };
-  const state = {};
-  const li = xs => xs.map(x => '<li>' + x + '</li>').join('');
-  Object.keys(phases).forEach(id => {
-    const ph = phases[id];
-    document.getElementById(id).innerHTML =
-      '<p style="font-size:.93rem;margin-bottom:12px"><b>' + ph.title + '</b></p>' +
-      '<div class="progress"><span id="' + id + '-lbl">0 of ' + ph.mods.length + ' complete</span><div class="bar"><i id="' + id + '-bar"></i></div></div>' +
-      '<table class="mods"><thead><tr><th style="width:31%">Module</th><th style="width:18%">Status</th><th>Learn · Assess · Answer key</th></tr></thead><tbody>' +
-      ph.mods.map((m, i) =>
-        '<tr><td><b>' + m.t + '</b><br><span class="pre">' + m.pre + '</span></td>' +
-        '<td><select data-k="' + id + '-' + i + '" data-p="' + id + '" aria-label="Status for ' + m.t + '"><option>Not started</option><option>In progress</option><option>Done</option></select></td>' +
-        '<td><details><summary>Learn</summary><p>' + m.learn + '</p></details>' +
-        '<details><summary>Assess</summary><ol>' + li(m.q) + '</ol></details>' +
-        '<details><summary>Answer key</summary><ol>' + li(m.a) + '</ol></details></td></tr>'
-      ).join('') + '</tbody></table>';
-  });
-  document.getElementById('demo').addEventListener('change', e => {
-    const s = e.target; if (!s.dataset || !s.dataset.k) return;
-    state[s.dataset.k] = s.value;
-    s.className = s.value === 'Done' ? 's-done' : (s.value === 'In progress' ? 's-prog' : '');
-    const p = s.dataset.p, n = phases[p].mods.length;
-    let done = 0; for (let i = 0; i < n; i++) if (state[p + '-' + i] === 'Done') done++;
-    document.getElementById(p + '-lbl').textContent = done + ' of ' + n + ' complete';
-    document.getElementById(p + '-bar').style.width = (done / n * 100) + '%';
-  });
-  const tabs = document.querySelectorAll('.tab');
-  tabs.forEach(t => t.addEventListener('click', () => {
-    tabs.forEach(x => { x.setAttribute('aria-selected', 'false'); document.getElementById(x.getAttribute('aria-controls')).hidden = true; });
-    t.setAttribute('aria-selected', 'true');
-    document.getElementById(t.getAttribute('aria-controls')).hidden = false;
-  }));
-
-  /* ----- sidebar scrollspy ----- */
-  const links = [...document.querySelectorAll('.side a')];
-  const docs = [...document.querySelectorAll('section.doc')];
-  const spy = new IntersectionObserver(entries => {
-    entries.forEach(en => {
-      if (en.isIntersecting) {
-        links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id));
-        const on = document.querySelector('.side a.on');
-        if (on && window.innerWidth <= 960) on.scrollIntoView({block:'nearest', inline:'center'});
-      }
-    });
-  }, {rootMargin:'-30% 0px -60% 0px'});
-  docs.forEach(d => spy.observe(d));
-
-  /* ----- search ----- */
-  const q = document.getElementById('q'), res = document.getElementById('results');
-  const index = docs.map(d => ({
-    id: d.id,
-    title: (d.querySelector('h1,h2') || {}).textContent || d.id,
-    where: (d.querySelector('.crumbs') || {}).textContent || '',
-    text: (d.dataset.k + ' ' + d.textContent).toLowerCase()
-  }));
-  let sel = 0, hits = [];
-  const draw = () => {
-    const term = q.value.trim().toLowerCase();
-    if (!term) { res.classList.remove('open'); return; }
-    const words = term.split(/\s+/);
-    hits = index.filter(x => words.every(w => x.text.includes(w)));
-    sel = 0;
-    res.innerHTML = '';
-    if (!hits.length) { const n = document.createElement('div'); n.className = 'none'; n.textContent = 'No matches. Try “AI”, “team”, or “FireEye”.'; res.appendChild(n); }
-    hits.forEach((h, i) => {
-      const a = document.createElement('a'); a.href = '#' + h.id; a.setAttribute('role', 'option');
-      if (i === 0) a.className = 'sel';
-      a.textContent = h.title;
-      const s = document.createElement('span'); s.textContent = h.where; a.appendChild(s);
-      a.addEventListener('click', () => { res.classList.remove('open'); q.blur(); });
-      res.appendChild(a);
-    });
-    res.classList.add('open');
-  };
-  q.addEventListener('input', draw);
-  q.addEventListener('keydown', e => {
-    const items = [...res.querySelectorAll('a')];
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-      e.preventDefault(); if (!items.length) return;
-      sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
-      items.forEach((a, i) => a.classList.toggle('sel', i === sel));
-    } else if (e.key === 'Enter' && items[sel]) {
-      e.preventDefault(); items[sel].click();
-    } else if (e.key === 'Escape') { res.classList.remove('open'); q.blur(); }
-  });
-  document.addEventListener('click', e => { if (!e.target.closest('.search')) res.classList.remove('open'); });
-  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== q && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); } });
-
-  /* ----- copy config ----- */
-  const cb = document.getElementById('copyBtn');
-  cb.addEventListener('click', () => {
-    const txt = document.getElementById('cfg').textContent;
-    try { navigator.clipboard.writeText(txt).then(() => { cb.textContent = 'Copied'; setTimeout(() => cb.textContent = 'Copy', 1500); }, () => { cb.textContent = 'Select & copy'; }); }
-    catch (err) { cb.textContent = 'Select & copy'; }
-  });
-
-  /* ----- was this helpful ----- */
-  const msg = document.getElementById('hmsg');
-  document.querySelectorAll('[data-h]').forEach(b => b.addEventListener('click', () => {
-    msg.textContent = b.dataset.h === 'yes'
-      ? 'Glad it helped. The best next step is a conversation: chiaderika@gmail.com'
-      : "Thanks for the feedback. I'm always revising. Tell me what was missing: chiaderika@gmail.com";
-  }));
-}
-</script>
-</body>
-</html>
+</div>

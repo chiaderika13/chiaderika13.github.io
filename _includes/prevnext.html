@@ -1,0 +1,5 @@
+{% assign found = false %}{% assign prev = nil %}{% assign next = nil %}{% for s in site.data.nav %}{% for p in s.pages %}{% if found and next == nil %}{% assign next = p %}{% endif %}{% if p.url == page.url %}{% assign found = true %}{% endif %}{% unless found %}{% assign prev = p %}{% endunless %}{% endfor %}{% endfor %}
+{% if found %}<nav class="prevnext" aria-label="More topics">
+{% if prev %}<a class="pn prev" href="{{ prev.url | relative_url }}"><span>← Previous</span><b>{{ prev.title }}</b></a>{% else %}<span></span>{% endif %}
+{% if next %}<a class="pn next" href="{{ next.url | relative_url }}"><span>Next →</span><b>{{ next.title }}</b></a>{% else %}<a class="pn next" href="{{ '/contact/' | relative_url }}"><span>Next →</span><b>Contact</b></a>{% endif %}
+</nav>{% endif %}
