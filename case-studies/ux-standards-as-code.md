@@ -52,7 +52,7 @@ First, I gave the standards a home where they could be versioned, reviewed, and 
 
 <div class="grid2">
 <div class="mini"><span class="n">Template</span><b>One structure for every UI element</b>1. Purpose of the element<br>2. Guidelines: general · formatting · capitalization and punctuation<br>3. Patterns, with a bracket-notation key<br>4. Examples, with Do and Don't callouts</div>
-<div class="mini"><span class="n">Coverage</span><b>13 element categories</b><ul>Buttons and Links</ul><ul>Confirmation Messages</ul><ul>Dialogs</ul><ul>Dropdowns</ul><ul>Error Messages</ul><ul>Informational banners</ul><ul>Instructions and Descriptions</ul><ul>Labels</ul><ul>Navigation Menus</ul><ul>Placeholder Text</ul><ul>Section Headings and Tab Names</ul><ul>Tooltips</ul><ul>Wizard Milestone Text</ul></div>
+<div class="mini"><span class="n">Coverage</span><b>13 element categories</b><b>1. Buttons and Links</b><b>2. Confirmation Messages</b><b>3. Dialogs</b><b>4. Dropdowns</b><b>5. Error Messages</b><b>6. Informational banners</b><b>7. Instructions and Descriptions</b><b>8. Labels</b><b>9. Navigation Menus</b><b>10. Placeholder Text</b><b>11. Section Headings and Tab Names</b><b>12. Tooltips</b><b>13. Wizard Milestone Text</b></div>
 </div>
 
 ```markdown
