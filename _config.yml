@@ -32,6 +32,7 @@ defaults:
       layout: doc
 
 exclude:
+  - assets/img/archive   # preserved photos, kept in the repository but not published
   - README.md
   - CONTRIBUTING.md
   - "*.zip"
