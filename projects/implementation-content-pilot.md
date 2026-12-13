@@ -9,7 +9,7 @@ description: Mapping content to implementation stages for customers, partners, a
 ---
 ## The problem
 
-Customers, partners, and Customer Success teams were implementing complex solutions, but the content they needed was scattered and organized by product, not by the stage of the implementation.
+Customers, partners, and Customer Success teams were implementing complex solutions, but the content they needed was scattered across different teams, not centralized, and not organized by the implementation stage.
 
 ## What I did
 
