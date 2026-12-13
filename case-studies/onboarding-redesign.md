@@ -1,9 +1,9 @@
 ---
 section: case-studies
-title: Redesigning onboarding from the learner's seat
+title: Redesigning Onboarding From the Learner's Seat
 type: Case study
 time: 7 min
-lead: A new technical writer's onboarding plan was organized, but it was mostly a checklist. In my first week I went through it as the new hire, diagnosed six structural gaps, and used AI to turn it into a phased learning path.
+lead: A new technical writer's onboarding plan was organized, but it was mostly a checklist. In my first week, I went through it as the new hire, diagnosed six structural gaps, and used AI to turn it into a phased learning path.
 description: Turning a checklist into a phased learning path with knowledge checks and visible progress.
 scripts: [onboarding-demo.js]
 result: Six structural gaps diagnosed in five days, and a phased, self-tracking onboarding hub drafted in a single session.
@@ -19,7 +19,7 @@ result: Six structural gaps diagnosed in five days, and a phased, self-tracking 
 <div><dt>My role</dt><dd>New-hire writer · learner, analyst, designer</dd></div>
 <div><dt>Timeline</dt><dd>Diagnosis in 5 days; draft in one session</dd></div>
 <div><dt>Tools</dt><dd>Confluence, Claude, Jira, GitHub</dd></div>
-<div><dt>Deliverable</dt><dd>Draft Confluence onboarding hub</dd></div>
+<div><dt>Deliverable</dt><dd>Draft Confluence Onboarding Hub</dd></div>
 </dl>
 
 <div class="callout note" markdown="1">
@@ -29,15 +29,15 @@ The original plan and the redesign belong to the employer, so this case study de
 
 ## Step 1. Assess the starting point
 
-The plan was well intentioned and covered a lot. Tasks were grouped into Week 1, 30-day, and 90-day milestones, and the plan had three parts:
+The plan was intensive and tied to extensive documentation and training materials. Tasks were grouped into Week 1, 30-day, and 90-day milestones, and the plan had three parts:
 
 - **Setup checklist:** GitHub, Jira, Confluence, Claude, Slack, internal systems, and development environments.
-- **Learning resources:** links to internal courses and documentation, about 80% of the plan.
+- **Learning resources:** Links to internal courses and documentation, about 80% of the plan.
 - **People:** 1:1 introductions with each teammate to learn their role and areas of ownership.
 
 <div class="callout" markdown="1">
 <span class="callout-title">The core problem</span>
-By day five I had done a lot of setup and reading, but I still couldn't answer the question that mattered most: *how do the process, the tools, and the environments work together, and where do I create a draft?* When a new hire can't connect activity to understanding, the plan isn't working yet.
+By day five, I had done a lot of setup and reading, but I still couldn't answer the questions that mattered most: <ol> *How do the process, the tools, and the environments work together?</ol><ol>*Where do I create a draft?*</ol>When a new hire can't connect activity to understanding, the plan isn't working yet.
 </div>
 
 ## Step 2. Diagnose the gaps
@@ -86,14 +86,14 @@ I designed the structure, the learning model, and the requirements. The AI handl
 
 ## Step 5. Measure the impact
 
-- **Faster time to first draft:** a new hire knows which environment to use and who to ask.
-- **Fewer blocked days:** ordered setup removes access and dependency loops.
-- **Understanding you can see:** knowledge checks give the learner and the manager a shared view of readiness.
-- **Less load on the manager:** named mentors spread out the questions.
+- **Faster time to first draft:** A new hire knows which environment to use and who to ask.
+- **Fewer blocked days:** Ordered setup removes access and dependency loops.
+- **Understanding you can see:** Knowledge checks give the learner and the manager a shared view of readiness.
+- **Less load on the manager:** Named mentors spread out the questions.
 
 <div class="callout tip" markdown="1">
 <span class="callout-title">How I'd measure it</span>
-Days to first merged draft · blocked or re-requested access tickets · knowledge-check scores by phase · new-hire confidence at days 5, 30, and 90 · manager time spent on onboarding questions.
+<ul>Days to merged first bug fix or draft</ul><ul>Blocked or re-requested access tickets</ul><ul>Knowledge-check scores by onboarding phase</ul><ul>new-hire confidence at days 5, 30, and 90 </ul><ul>Manager time spent on onboarding questions</ul>
 </div>
 
 <blockquote class="quote"><p>She consistently demonstrates patience and a willingness to guide and help with documentation updates… one-on-one guidance beyond the initial training provided.</p><footer><b>Information Developer</b> · performance review feedback</footer></blockquote>
