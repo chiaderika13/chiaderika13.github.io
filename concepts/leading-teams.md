@@ -15,15 +15,15 @@ description: Leading like a teacher, from hiring and onboarding to delivery unde
 
 ## Hire for growth, then build the ramp
 
-I ran full-cycle hiring myself for two senior writers and two junior writers. Then I designed a ramp around three things: squad rotations with Engineering, 1:1 mentorship, and project-based assessments. Junior writers grew into confident contributors.
+I led the full-cycle hiring process for two senior writers and two junior writers. Then I designed the onboarding training around three things: squad rotations with Engineering, 1:1 mentorship, and project-based assessments. Junior writers grew into confident contributors in five months.
 
 ## Plan capacity in the open
 
-When release volume jumped, I created a documentation release roadmap, moved the team to two-week sprints in Jira, and reported capacity and delivery risk to leadership every quarter. Visible plans make for better conversations about tradeoffs.
+When release volume increased, I created a documentation release roadmap, moved the team to two-week sprints in Jira, and reported capacity and delivery risk to leadership every quarter. Visible plans make for better conversations about tradeoffs.
 
 ## Grow contributors outside the team
 
-Documentation scales when product managers and engineers can contribute safely. I gave PMs 1:1 GitLab training, wrote contributor guidance, and gave internal talks on UX content, AI automation, and the solution content process.
+Documentation scales when product managers and engineers can contribute safely. I provided 1:1 doc-contributor training to new-hire Product Managers and Information Developers, wrote contributor guidance, and gave internal talks on adopting and using good UX content standards, AI automation, and the solution content process.
 
 ## Protect the team through change
 
