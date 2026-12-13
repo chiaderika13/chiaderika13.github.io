@@ -2,9 +2,9 @@
 section: projects
 title: "10 releases in 60 days with 2 writers"
 type: Project brief
-result: All 10 releases shipped on time or early, 6 of them in the first 24 days, with 2 writers.
+result: All 10 releases shipped on time or early, including 6 in the first 24 days, with 2 writers.
 time: 2 min
-lead: In early 2023, solutions release volume jumped 67% with no increase in headcount. We shipped all of it on time.
+lead: In early 2023, solutions release volume jumped 67% with no increase in headcount. We shipped it all on time.
 description: Absorbing a 67% jump in release volume with no new headcount.
 ---
 ## The problem
