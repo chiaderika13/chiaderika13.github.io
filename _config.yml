@@ -13,6 +13,10 @@ email: chiaderika@gmail.com
 linkedin: https://www.linkedin.com/in/derikachiagoni
 resume: /assets/files/DerikaChia_Resume_2026.pdf
 last_updated: December 2026
+# Optional: a form service endpoint for the Contact page feedback form
+# (for example, a free Formspree form URL like https://formspree.io/f/abcdwxyz).
+# Leave it empty and the form opens the visitor's email app instead.
+feedback_endpoint: ""
 
 permalink: pretty
 markdown: kramdown
