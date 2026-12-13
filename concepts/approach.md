@@ -3,7 +3,7 @@ section: concepts
 title: How I approach content problems
 type: Concept
 time: 5 min
-lead: I started out as a high school math teacher, and it still shapes how I work. I look at content from the learner's side first, and I don't consider it done until people can find it and use it.
+lead: I started out as a high school math teacher, and the skills and lessons I developed still shape how I approach content development and the user experience. I start with the learner's perspective, and I don't consider it done until people can find it quickly and use it effectively.
 description: Five principles I apply to documentation, training, and enablement.
 ---
 
@@ -14,13 +14,13 @@ description: Five principles I apply to documentation, training, and enablement.
 
 ## 1. Experience it as the user
 
-Before I change anything, I go through the content the way a new user or new hire would. I note every point where the path breaks, branches, or goes quiet. That experience becomes data, not a complaint.
+Before I change anything, I go through the content like a new user or new hire. I note every point where the path breaks, branches, or goes quiet. That experience becomes data, not a complaint.
 
-**In practice:** I diagnosed six structural gaps in an onboarding plan during my first week as the new hire. See [Redesigning onboarding](/case-studies/onboarding-redesign/).
+**In practice:** During my first week as a new hire, I diagnosed six structural gaps in an onboarding plan. See [Redesigning onboarding](/case-studies/onboarding-redesign/).
 
 ## 2. Map process → tools → people
 
-Content works when it connects the steps of the work to the systems used at each step and the people who own them. Most gaps I find are missing connections, not missing information.
+Content works when it connects the process to the systems used at each stage and the people who own them. Most gaps I find are missing connections, not information.
 
 **In practice:** I mapped content to implementation stages so customers, partners, and CS teams knew what to read when. See the [Implementation content pilot](/projects/implementation-content-pilot/).
 
@@ -32,7 +32,7 @@ People need to know what to learn next and be able to tell when they've learned 
 
 ## 4. Make it findable and accessible
 
-Content that people can't find, or can't use, might as well not exist. A correct answer buried three clicks deep, written in internal jargon, or readable only by people with perfect vision and a mouse is still a support ticket waiting to happen. I treat **discoverability** and **accessibility** as part of the design, not a final check.
+Content users can't find or take action on might as well not exist. A correct answer buried three clicks deep, written in internal jargon, or readable only by people with perfect vision and a mouse is still a support ticket waiting to happen. I treat **discoverability** and **accessibility** as part of the design, not a final check.
 
 ### Discoverability: help people find the answer
 
@@ -47,7 +47,7 @@ Content that people can't find, or can't use, might as well not exist. A correct
 - **Meet WCAG 2.2 AA.** Text contrast of at least 4.5:1, visible focus, full keyboard access, and no information carried by color alone.
 - **Use real structure.** One H1, headings in order, lists and tables marked up as lists and tables, and links that make sense out of context.
 - **Describe every image.** Alt text for diagrams and screenshots, and a text alternative wherever a picture carries meaning.
-- **Write in plain, inclusive language.** Short sentences, defined terms, and no idioms that don't translate.
+- **Write in plain, inclusive language.** Use short sentences, define terms, and avoid idioms that don't translate.
 - **Respect user settings.** Content that scales with zoom, reflows on small screens, and honors reduced-motion preferences.
 
 <div class="takeaway"><p><span class="tk">KEY TAKEAWAY</span>If people can't find it or can't use it, the content isn't finished. <strong>Discoverability and accessibility are part of quality, not a checklist at the end.</strong></p></div>
@@ -57,7 +57,7 @@ Content that people can't find, or can't use, might as well not exist. A correct
 - [Archiving 40 of 61 outdated doc sets](/projects/doc-deprecation-hackathon/) so current content wasn't competing with versions nobody should use.
 - Tracking **image alt text** as its own focus area in the [AI adoption framework](/case-studies/ai-adoption-framework/), so accessibility work was measured, not assumed.
 - Building [13 UX content standards](/case-studies/ux-standards-as-code/) with one template, so every standard can be scanned and searched the same way.
-- **This site:** search, a consistent topic template, color contrast checked against WCAG AA, descriptions for every diagram, and full keyboard navigation.
+- **This site:** Search, a consistent topic template, color contrast checked against WCAG AA, descriptions for every diagram, and full keyboard navigation.
 
 ## 5. Scale it and measure it
 
