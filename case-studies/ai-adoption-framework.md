@@ -1,6 +1,6 @@
 ---
 section: case-studies
-title: "AI adoption: from 0% to every goal met"
+title: "AI Adoption: From 0% to Every Goal Meet"
 type: Case study
 time: 8 min
 lead: Leadership wanted AI in everyday content work, but nobody could say how far along we were. I defined what "using AI" meant for each content type, measured it every month across 15 solutions, and gave writers the tools to get there.
@@ -10,7 +10,7 @@ result: In January, 4 solutions were at 0% adoption. By August, all 15 active so
 ---
 <p class="glance-title">At a glance</p>
 <div class="glance-box">
-<div><b>The problem</b><p>Leadership wanted AI in everyday content work, but adoption was uneven and nobody could say how far along the team was.</p></div>
+<div><b>The problem</b><p>Leadership wanted AI in everyday content work, but adoption was uneven, and nobody could say how far along the team was.</p></div>
 <div><b>What I did</b><p>Defined a maturity scale, set goals for each content type, tracked 15 solutions monthly, and built Kiro steering files to make AI drafting practical.</p></div>
 <div><b>The result</b><p>4 solutions at 0% in January; all 15 active solutions at or above goal by August, with human review in every workflow.</p></div>
 </div>
@@ -23,10 +23,10 @@ result: In January, 4 solutions were at 0% adoption. By August, all 15 active so
 </dl>
 
 <div class="stats dark">
-<div><b>4 → 0</b><span>solutions at 0% adoption, January to August</span></div>
-<div><b>15 / 15</b><span>active solutions met or beat their goals by August</span></div>
-<div><b>20+</b><span>content types covered by steering files</span></div>
-<div><b>Monthly</b><span>progress reviewed against goals</span></div>
+<div><b>4 → 0</b><span>Solutions at 0% adoption, January to August</span></div>
+<div><b>15 / 15</b><span>Active solutions met or beat their goals by August</span></div>
+<div><b>20+</b><span>Content types covered by steering files</span></div>
+<div><b>Monthly</b><span>Progress reviewed against goals</span></div>
 </div>
 
 <div class="callout note" markdown="1">
@@ -36,12 +36,12 @@ Product names, people, and data in the examples below are fictional. The structu
 
 ## Step 1. Define the problem
 
-My team had AI tools, but adoption was uneven and invisible. Some writers used AI every day; others hadn't started. When leadership asked how far along we were, the honest answer was "it depends who you ask."
+My team had AI tools, but adoption was inconsistent and hard to track. Some writers used AI every day; others hadn't started. When leadership asked how far along we were, the honest answer was "it depends on who you ask."
 
-The real problem wasn't adoption. It was that we had **no shared definition of progress**. "Using AI" meant something different to every writer and for every content type, so we couldn't measure it, set goals for it, or help anyone move forward.
+The real problem wasn't adoption. We had **no shared definition of progress**. "Using AI" meant something different to every writer and for every content type, so we couldn't measure it, set goals for it, or help anyone move forward.
 
 <div class="callout" markdown="1">
-<span class="callout-title">The goal I set</span>
+<span class="callout-title">The Goal I Set</span>
 Not just tool usage, but efficiency maturity: every content type moving toward AI-drafted, human-reviewed content wherever it was safe and useful.
 </div>
 
@@ -61,18 +61,18 @@ I defined five levels of AI maturity, each with a point value that reflects its 
 Each solution produced the same kinds of content, so I listed them as focus areas that every writer would rate monthly:
 
 <div class="grid3">
-<div class="mini"><span class="n">Release content</span><b>Planning and release notes</b>Content plans · Release notes</div>
-<div class="mini"><span class="n">Core docs</span><b>Overviews and guides</b>Solution and module overviews · Solution and module install guides · Feature matrix</div>
-<div class="mini"><span class="n">Quality and maintenance</span><b>Upkeep</b>Image alt text · UX strings · File and image naming updates · Broken links · Merge conflicts</div>
+<div class="mini"><span class="n">Release Content</span><b>Planning and Release Notes</b><ul>Content Plans</ul> <ul>Release notes</ul></div>
+<div class="mini"><span class="n">Core Docs</span><b>Overviews and User Guides</b><ul>Solution and Module Overviews</ul><ul>Solution and Module Install Guides</ul><ul>Feature Matrix</ul></div>
+<div class="mini"><span class="n">Quality and Maintenance</span><b>Upkeep</b><ul>Image Alt Text</ul><ul>UX Strings</ul><ul>File and Image Naming Update</ul><ul>Broken Links and Merge Conflicts</ul></div>
 </div>
 
-Each focus area got its own goal, set with team leads. Release notes could realistically reach AI-generated with human review; a feature matrix might only reach AI-assisted. Different goals made the targets fair.
+Each focus area got its own goal, with a designated team lead as the owner. Release notes could realistically reach AI-generated with human review; a feature matrix might only reach AI-assisted. Different goals made the targets fair.
 
 ## Step 4. Build the tracker
 
 I built a shared tracker with one tab per month. Each writer updated their solutions by the last Friday of the month, choosing a maturity level for each focus area from a dropdown. A separate scoring table converted selections into points, so the data entry stayed clean.
 
-Each solution's **adoption score** is its total points divided by the total of its goals, for the focus areas that applied that month. 100% means the solution met its goals; above 100% means it beat them.
+Each solution's **adoption score** is its total points divided by the total goal points for the focus areas that applied that month. 100% means the solution met its goals; above 100% means it beat them.
 
 **Try it:** change a dropdown, or load January and August to compare.
 
@@ -82,7 +82,7 @@ Each solution's **adoption score** is its total points divided by the total of i
 
 Measurement alone doesn't change behavior. To make "AI-generated, human review" practical, I designed a **Kiro steering-file framework** covering more than 20 content types. Steering files gave the AI the structure, required sections, terminology, and voice for each content type, so first drafts already followed our standards. Shared helper files kept terminology consistent across solutions.
 
-Writers stayed accountable for accuracy. AI did the drafting; people did the reviewing, editing, and approving.
+Writers stayed accountable for accuracy. AI drafted, while the Information Developers reviewed, edited, and approved.
 
 ## Step 6. Review progress monthly
 
@@ -104,11 +104,11 @@ A month-over-month view turned the tracker into a shared target. Each month I re
 In January, **4 solutions were at 0%**. By August, **all 15 active solutions met or exceeded their adoption goals**. Release notes, solution overviews, and install guides moved to AI-drafted, human-reviewed content as the standard way of working.
 </div>
 
-<div class="takeaway"><p><span class="tk">KEY TAKEAWAY</span>Measurement didn't change behavior by itself. <strong>Pairing a visible goal with tools that made the goal reachable is what moved the portfolio.</strong></p></div>
+<div class="takeaway"><p><span class="tk">KEY TAKEAWAY</span>Measurement didn't change behavior by itself. <strong>Pairing a visible goal with tools that made it reachable moved the portfolio.</strong></p></div>
 
 <blockquote class="quote"><p>Derika embodies the concept of continuous improvement… a willingness to deliver content differently to ensure that we are delivering content in ways that will be meaningful to the audiences we're looking to engage.</p><footer><b>Product Manager</b> · performance review feedback</footer></blockquote>
 
-- **A shared definition of progress.** "How far along are we?" now had a number, for every solution and content type.
+- **A shared definition of progress.** "How far along are we?" now had a number for every solution and content type.
 - **Fair, specific goals.** Goals for each focus area kept the targets realistic and meaningful.
 - **Quality held.** Human review stayed in every workflow, so speed didn't cost accuracy.
 
