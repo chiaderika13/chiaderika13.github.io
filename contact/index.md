@@ -10,7 +10,7 @@ If your organization needs a content strategy that drives adoption, enablement t
 
 <div class="btns"><a class="btn btn-dark" href="mailto:chiaderika@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/derikachiagoni">LinkedIn</a><a class="btn" href="/assets/files/DerikaChia_Resume_2026.pdf">Résumé (PDF)</a></div>
 
-chiaderika@gmail.com · linkedin.com/in/derikachiagoni · Round Rock, Texas
+[chiaderika@gmail.com](mailto:chiaderika@gmail.com) · [linkedin.com/in/derikachiagoni](linkedin.com/in/derikachiagoni) · Round Rock, Texas
 
 <div class="helpful"><span id="hq">Was this site helpful?</span><button type="button" data-h="yes" aria-pressed="false">Yes</button><button type="button" data-h="no" aria-pressed="false" aria-controls="fbForm" aria-expanded="false">Not yet</button><p id="hmsg" aria-live="polite"></p></div>
 <form id="fbForm" class="fb" hidden novalidate data-endpoint="{{ site.feedback_endpoint }}" data-email="{{ site.email }}" aria-labelledby="fbLegend">
