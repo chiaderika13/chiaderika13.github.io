@@ -2,6 +2,7 @@
 section: projects
 title: "Documentation deprecation hackathon"
 type: Project brief
+result: 40 of 61 out-of-support doc sets archived, with nothing lost and a policy to keep it current.
 time: 2 min
 lead: During an engineering hackathon, I led my team through archiving out-of-support documentation and set a policy so it wouldn't pile up again.
 description: Archiving 40 of 61 out-of-support doc sets and writing the policy to keep it that way.
@@ -18,6 +19,12 @@ The docs site still published 61 solution doc sets, many for versions that were 
 - Presented the outcomes to the full Information Development team.
 
 ## The result
+
+<div class="compare" role="group" aria-label="Published solution doc sets">
+<p class="cmp-title">Published solution doc sets</p>
+<div class="cmp-row"><span class="lab">Before the hackathon</span><div class="cmp-bar" aria-hidden="true"><i style="width:100%"></i></div><span class="val">61</span></div>
+<div class="cmp-row after"><span class="lab">After the hackathon</span><div class="cmp-bar" aria-hidden="true"><i style="width:34%"></i></div><span class="val">21</span></div>
+</div>
 
 <div class="callout result" markdown="1">
 <span class="callout-title">Result</span>

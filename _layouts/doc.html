@@ -5,17 +5,20 @@ layout: default
 <div class="doc-grid">
 <article class="article">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Docs</a>{% if sec and sec.url != page.url %}<span>/</span><a href="{{ sec.url | relative_url }}">{{ sec.title }}</a>{% endif %}<span>/</span><b>{{ page.title }}</b></nav>
-  <header class="doc-head">
-    {% if page.type %}<span class="kind">{{ page.type }}</span>{% endif %}
+  <header class="doc-head doc-hero">
+    <div class="doc-hero-top">{% if sec %}<span class="hero-ico"><i class="ico ico-{{ sec.icon }}" aria-hidden="true"></i></span>{% endif %}{% if page.type %}<span class="kind">{{ page.type }}</span>{% endif %}</div>
     <h1>{{ page.title }}</h1>
     {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+    {% if page.result %}<p class="key-result"><b>KEY RESULT</b><span>{{ page.result }}</span></p>{% endif %}
     <div class="doc-meta">{% if page.time %}<span>{{ page.time }} read</span>{% endif %}<span>Updated {{ site.last_updated }}</span><a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View source</a></div>
   </header>
   <div class="prose">
 {{ content }}
   </div>
+  {% if page.section == "case-studies" or page.section == "projects" %}{% include cta.html %}{% endif %}
   {% include prevnext.html %}
 </article>
+<div class="read-progress" aria-hidden="true"><i></i></div>
 <aside class="toc" aria-label="On this page">
   <div class="toc-in">
     <p class="toc-title">On this page</p>

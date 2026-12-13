@@ -2,6 +2,7 @@
 section: projects
 title: "Implementation content pilot"
 type: Project brief
+result: New user guides were in use by partner teams on live implementations soon after launch.
 time: 2 min
 lead: I proposed shifting my team toward detailed implementation content, then led a pilot for a government acquisition solution suite to prove it out.
 description: Mapping content to implementation stages for customers, partners, and CS teams.

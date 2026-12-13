@@ -4,10 +4,11 @@ layout: default
 {% assign sec = site.data.nav | where: "key", page.section | first %}
 <div class="section-wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Docs</a><span>/</span><b>{{ sec.title }}</b></nav>
-  <header class="doc-head">
-    <span class="kind">Section</span>
+  <header class="doc-head doc-hero">
+    <div class="doc-hero-top"><span class="hero-ico"><i class="ico ico-{{ sec.icon }}" aria-hidden="true"></i></span><span class="kind">Section</span></div>
     <h1>{{ page.title }}</h1>
     {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+    <div class="doc-meta"><span>{{ sec.pages.size }} topics</span><a href="https://github.com/{{ site.repository }}/tree/main/{{ page.dir | remove_first: '/' }}">View folder</a></div>
   </header>
   <div class="prose">
 {{ content }}

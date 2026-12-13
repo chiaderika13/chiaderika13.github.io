@@ -18,6 +18,16 @@
     t.parentNode.insertBefore(w, t); w.appendChild(t);
   });
 
+  /* ----- keyboard access for regions that scroll sideways ----- */
+  const markScroll = () => document.querySelectorAll('.fig-scroll, .table-scroll, pre, .flow, .tabs').forEach(el => {
+    if (el.scrollWidth > el.clientWidth + 2) {
+      if (!el.hasAttribute('tabindex')) { el.setAttribute('tabindex', '0'); el.dataset.scrollFocus = ''; }
+      if (!el.getAttribute('aria-label') && !el.getAttribute('role')) { el.setAttribute('role', 'region'); el.setAttribute('aria-label', 'Scrollable content'); }
+    }
+  });
+  markScroll(); addEventListener('resize', markScroll);
+  window.markScroll = markScroll;
+
   /* ----- on this page ----- */
   const toc = document.getElementById('toc');
   const heads = [...document.querySelectorAll('.prose h2, .prose h3')].filter(h => !h.closest('.demo'));
@@ -62,9 +72,12 @@
     }
     hits.forEach((h, i) => {
       const a = document.createElement('a'); a.href = h.url; a.setAttribute('role', 'option');
+      if (h.key) a.dataset.sec = h.key;
       if (i === 0) a.className = 'sel';
       const b = document.createElement('b'); b.textContent = h.title;
-      const s = document.createElement('span'); s.textContent = h.section + (h.description ? ' · ' + h.description : '');
+      const s = document.createElement('span');
+      const c = document.createElement('span'); c.className = 'chip'; c.textContent = h.section;
+      s.append(c, document.createTextNode(h.description || ''));
       a.append(b, s); res.appendChild(a);
     });
     res.classList.add('open');
@@ -87,6 +100,17 @@
       if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); }
     });
   }
+
+  /* ----- reading progress and back to top ----- */
+  const bar = document.querySelector('.read-progress i');
+  const top = document.querySelector('.to-top');
+  const onScroll = () => {
+    const h = document.documentElement.scrollHeight - innerHeight;
+    if (bar) bar.style.width = (h > 0 ? Math.min(100, scrollY / h * 100) : 0) + '%';
+    if (top) top.classList.toggle('show', scrollY > 900);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  if (top) top.addEventListener('click', () => { scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); const m = document.getElementById('main'); if (m) { m.setAttribute('tabindex', '-1'); m.focus({ preventScroll: true }); } });
 
   /* ----- was this helpful ----- */
   const msg = document.getElementById('hmsg');

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">AI adoption trend, January to August</title>
+<desc id="d">Line chart. The share of active solutions at or above their AI adoption goal rose from 21 percent in January (3 of 14) to 100 percent in August (15 of 15). Solutions at 0 percent fell from 4 in January to 0 in August. Illustrative values; the January and August outcomes match the real results.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6475"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3501a"/></marker></defs>
+<rect width="800" height="320" rx="16" fill="#fbfaf7"/>
+<line x1="70" y1="270.0" x2="770" y2="270.0" stroke="#e6e1d7" stroke-width="1"/>
+<text x="60" y="274.0" font-size="12" fill="#5b6475" font-weight="400" text-anchor="end">0%</text>
+<line x1="70" y1="212.5" x2="770" y2="212.5" stroke="#e6e1d7" stroke-width="1"/>
+<text x="60" y="216.5" font-size="12" fill="#5b6475" font-weight="400" text-anchor="end">25%</text>
+<line x1="70" y1="155.0" x2="770" y2="155.0" stroke="#e6e1d7" stroke-width="1"/>
+<text x="60" y="159.0" font-size="12" fill="#5b6475" font-weight="400" text-anchor="end">50%</text>
+<line x1="70" y1="97.5" x2="770" y2="97.5" stroke="#e6e1d7" stroke-width="1"/>
+<text x="60" y="101.5" font-size="12" fill="#5b6475" font-weight="400" text-anchor="end">75%</text>
+<line x1="70" y1="40.0" x2="770" y2="40.0" stroke="#e6e1d7" stroke-width="1"/>
+<text x="60" y="44.0" font-size="12" fill="#5b6475" font-weight="400" text-anchor="end">100%</text>
+<text x="70.0" y="292" font-size="12.5" fill="#5b6475" font-weight="400" text-anchor="middle">Jan</text>
+<text x="170.0" y="292" font-size="12.5" fill="#5b6475" font-weight="400" text-anchor="middle">Feb</text>
+<text x="270.0" y="292" font-size="12.5" fill="#5b6475" font-weight="400" text-anchor="middle">Mar</text>
+<text x="370.0" y="292" font-size="12.5" fill="#5b6475" font-weight="400" text-anchor="middle">Apr</text>
+<text x="470.0" y="292" font-size="12.5" fill="#5b6475" font-weight="400" text-anchor="middle">May</text>
+<text x="570.0" y="292" font-size="12.5" fill="#5b6475" font-weight="400" text-anchor="middle">Jun</text>
+<text x="670.0" y="292" font-size="12.5" fill="#5b6475" font-weight="400" text-anchor="middle">Jul</text>
+<text x="770.0" y="292" font-size="12.5" fill="#5b6475" font-weight="400" text-anchor="middle">Aug</text>
+<polygon points="70.0,270 70.0,221.7 170.0,207.9 270.0,148.1 370.0,138.9 470.0,92.9 570.0,106.7 670.0,58.4 770.0,40.0 770.0,270" fill="#fdeee2" opacity=".7"/>
+<polyline points="70.0,221.7 170.0,207.9 270.0,148.1 370.0,138.9 470.0,92.9 570.0,106.7 670.0,58.4 770.0,40.0" fill="none" stroke="#b3501a" stroke-width="3"/>
+<circle cx="70.0" cy="221.7" r="5" fill="#fff" stroke="#b3501a" stroke-width="2.5"/>
+<circle cx="170.0" cy="207.9" r="5" fill="#fff" stroke="#b3501a" stroke-width="2.5"/>
+<circle cx="270.0" cy="148.1" r="5" fill="#fff" stroke="#b3501a" stroke-width="2.5"/>
+<circle cx="370.0" cy="138.9" r="5" fill="#fff" stroke="#b3501a" stroke-width="2.5"/>
+<circle cx="470.0" cy="92.9" r="5" fill="#fff" stroke="#b3501a" stroke-width="2.5"/>
+<circle cx="570.0" cy="106.7" r="5" fill="#fff" stroke="#b3501a" stroke-width="2.5"/>
+<circle cx="670.0" cy="58.4" r="5" fill="#fff" stroke="#b3501a" stroke-width="2.5"/>
+<circle cx="770.0" cy="40.0" r="5" fill="#fff" stroke="#b3501a" stroke-width="2.5"/>
+<polyline points="70.0,204.3 170.0,224.0 270.0,239.3 370.0,253.6 470.0,270.0 570.0,270.0 670.0,270.0 770.0,270.0" fill="none" stroke="#44536b" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="80.0" y="245.7" font-size="12.5" fill="#b3501a" font-weight="700" text-anchor="start">3 of 14 at goal</text>
+<text x="80.0" y="192.28571428571428" font-size="12.5" fill="#44536b" font-weight="700" text-anchor="start">4 at 0%</text>
+<text x="764.0" y="26.0" font-size="13" fill="#b3501a" font-weight="700" text-anchor="end">15 of 15 at goal</text>
+<line x1="70" y1="300" x2="96" y2="300" stroke="#b3501a" stroke-width="3"/>
+<text x="104" y="304" font-size="12.5" fill="#3f4859" font-weight="400" text-anchor="start">Solutions at or above goal (share of active)</text>
+<line x1="400" y1="300" x2="426" y2="300" stroke="#44536b" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="434" y="304" font-size="12.5" fill="#3f4859" font-weight="400" text-anchor="start">Solutions at 0%</text>
+</svg>

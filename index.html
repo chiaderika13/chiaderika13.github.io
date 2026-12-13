@@ -9,9 +9,9 @@ description: Derika Chia builds the programs, teams, and AI workflows that help 
 
 <section class="hero">
   <div>
-    <div class="eyebrow">Technical education &amp; content enablement leader</div>
+    <div class="eyebrow">Content strategy, enablement &amp; management leader</div>
     <h1>I build programs that help people <span class="hl">learn the work</span> and do it well.</h1>
-    <p class="lead">For 30 years I've moved between the classroom, the training room, and the documentation team. Today I lead writing teams, design enablement programs, and build AI workflows with human review that help customers and partners adopt complex enterprise software.</p>
+    <p class="lead">For 30 years I've moved between the classroom, the training room, and the documentation team. Today I set content strategy, lead writing teams, design enablement programs, and build AI workflows with human review that help customers and partners adopt complex enterprise software.</p>
     <p class="lead" style="font-size:1rem">This portfolio is written as documentation. If it's easy to find your way around, that's the work speaking for itself.</p>
     <div class="btns">
       <a class="btn btn-dark" href="{{ '/start/quick-start/' | relative_url }}">Quick start for hiring managers</a>
@@ -23,7 +23,7 @@ description: Derika Chia builds the programs, teams, and AI workflows that help 
     <div class="profile-body">
       <b>Derika Chia</b>
       <span>Round Rock, Texas · open to remote</span>
-<pre><span class="k">role</span>: <span class="s">Sr. Manager / Director, Content</span>
+<pre><span class="k">seeking</span>: <span class="s">Executive &amp; C-suite content roles</span>
 <span class="k">leads_like</span>: <span class="s">a teacher</span>
 <span class="k">status</span>: <span class="v">available</span>  <span class="c"># let's talk</span></pre>
     </div>
@@ -32,7 +32,7 @@ description: Derika Chia builds the programs, teams, and AI workflows that help 
 
 <section class="band" aria-labelledby="h-results">
   <div class="band-head"><h2 id="h-results">Results at a glance</h2><a href="{{ '/reference/results/' | relative_url }}">Full results reference →</a></div>
-  <div class="stats">
+  <div class="stats dark">
     <div><b>15 / 15</b><span>solutions met or beat their AI adoption goals, up from 4 at 0%</span></div>
     <div><b>5 → 20</b><span>products in the documentation portfolio I owned</span></div>
     <div><b>50%+</b><span>less development time with a single-source framework</span></div>
@@ -57,13 +57,30 @@ description: Derika Chia builds the programs, teams, and AI workflows that help 
       <div class="big"><div><b>6</b>structural gaps fixed</div><div><b>1</b>session to a working draft</div></div>
       <span class="go">Read the case study →</span>
     </a>
+    <a class="feat" href="{{ '/case-studies/ux-standards-as-code/' | relative_url }}" style="grid-column:1 / -1">
+      <span class="kind">Case study · Content governance</span>
+      <h3>UX content standards as code: closing the loop</h3>
+      <p>Thirteen standards moved into Markdown, plus a steering file that turns approved consults into traceable standards updates and stops when nothing new is needed.</p>
+      <span class="go">Read the case study →</span>
+    </a>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-how">
+  <div class="how">
+    <div>
+      <h2 id="h-how" style="font-size:clamp(1.4rem,2.4vw,1.8rem)">How I work</h2>
+      <p>Five principles shape every program I lead, from a single onboarding plan to a 20-product documentation portfolio. The fourth one, making content findable and accessible, is the one most teams leave until the end.</p>
+      <a class="btn" href="{{ '/concepts/approach/' | relative_url }}">Read how I approach content problems</a>
+    </div>
+    <figure class="fig" style="margin:0"><div class="fig-scroll"><img src="{{ '/assets/diagrams/approach-cycle.svg' | relative_url }}" width="800" height="264" loading="lazy" alt="Five principles in sequence: experience it as the user; map process, tools, and people; design for learning; make it findable and accessible; scale it and measure it. Feedback from real users starts the next cycle."></div></figure>
   </div>
 </section>
 
 <section class="band" aria-labelledby="h-browse">
   <div class="band-head"><h2 id="h-browse">Browse the documentation</h2><a href="https://github.com/{{ site.repository }}">View the source on GitHub →</a></div>
   <div class="sec-cards">
-    {% for s in site.data.nav %}<a class="sec-card" href="{{ s.url | relative_url }}"><span class="ib"><i class="ico ico-{{ s.icon }}" aria-hidden="true"></i></span><div><b>{{ s.title }}</b><span>{{ s.description }}</span>{% if s.pages.size > 0 %}<small>{{ s.pages.size }} topics</small>{% endif %}</div></a>
+    {% for s in site.data.nav %}<a class="sec-card" data-sec="{{ s.key }}" href="{{ s.url | relative_url }}"><span class="ib"><i class="ico ico-{{ s.icon }}" aria-hidden="true"></i></span><div><b>{{ s.title }}</b><span>{{ s.description }}</span>{% if s.pages.size > 0 %}<small>{{ s.pages.size }} topics</small>{% endif %}</div></a>
     {% endfor %}
   </div>
 </section>

@@ -18,6 +18,7 @@ The site is maintained as docs-as-code. Every page is a Markdown topic file, nav
 ├── concepts/                   # How I think: approach, AI, leadership
 ├── case-studies/               # In-depth, step-by-step case studies
 │   ├── ai-adoption-framework.md
+│   ├── ux-standards-as-code.md
 │   └── onboarding-redesign.md
 ├── projects/                   # Short project briefs
 ├── reference/                  # Results, release notes, recognition, skills
@@ -29,6 +30,7 @@ The site is maintained as docs-as-code. Every page is a Markdown topic file, nav
 ├── assets/
 │   ├── css/site.css            # Design tokens and components
 │   ├── js/                     # Search, table of contents, interactive demos
+│   ├── diagrams/               # SVG diagrams, each with a title and description for screen readers
 │   ├── img/                    # Headshot, social preview image, icons
 │   └── files/                  # Résumé (PDF)
 ├── search.json                 # Search index, generated at build time
@@ -58,6 +60,10 @@ lead: One-sentence summary shown under the title.
 ```
 
 Section landing pages build their content browsers from `_data/nav.yml`, so a new topic appears in the header, the sidebar, its section, search, and the previous/next links when it's added to the navigation file.
+
+## Accessibility
+
+The site targets WCAG 2.2 AA: text contrast of at least 4.5:1, visible keyboard focus, keyboard access to every control and scrolling region, alt text for every diagram, and no information carried by color alone. Every page is checked with axe-core at desktop and mobile widths before release.
 
 ## Content notice
 

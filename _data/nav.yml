@@ -30,8 +30,8 @@
       url: /concepts/approach/
       file: concepts/approach.md
       type: Concept
-      time: 3 min
-      description: Four principles I apply to documentation, training, and enablement.
+      time: 5 min
+      description: Five principles, including discoverability and accessibility, that I apply to every content program.
     - title: How I use AI in content work
       url: /concepts/ai-in-content-work/
       file: concepts/ai-in-content-work.md
@@ -57,6 +57,12 @@
       type: Case study
       time: 8 min
       description: How I defined, measured, and drove AI-assisted workflows across a 15-solution portfolio.
+    - title: "UX content standards as code: closing the loop"
+      url: /case-studies/ux-standards-as-code/
+      file: case-studies/ux-standards-as-code.md
+      type: Case study
+      time: 7 min
+      description: Turning scattered UX content decisions into versioned, traceable standards with Markdown and a Kiro steering file.
     - title: Redesigning onboarding from the learner's seat
       url: /case-studies/onboarding-redesign/
       file: case-studies/onboarding-redesign.md

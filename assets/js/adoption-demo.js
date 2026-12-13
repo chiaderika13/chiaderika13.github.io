@@ -59,7 +59,7 @@
       rows[+s.dataset.r].v[+s.dataset.c] = s.value; draw();
     });
     document.querySelectorAll('[data-preset]').forEach(b => b.addEventListener('click', () => {
-      rows = JSON.parse(JSON.stringify(PRESETS[b.dataset.preset])); draw();
+      rows = JSON.parse(JSON.stringify(PRESETS[b.dataset.preset])); draw(); if (window.markScroll) window.markScroll();
     }));
     draw();
   }
@@ -92,7 +92,9 @@
     out.textContent = MONTHS[m];
     grid.innerHTML = DATA.map(([n, vals]) => {
       const v = vals[m];
-      return '<div class="cell ' + zone(v) + '"><b>' + n + '</b><span>' + (v === null ? '—' : v + '%') + '</span></div>';
+      const sym = v === null ? '–' : v >= 100 ? '✓' : v === 0 ? '✕' : '!';
+      const label = v === null ? 'no release' : v >= 100 ? 'at or above goal' : v === 0 ? 'at 0%' : 'below goal';
+      return '<div class="cell ' + zone(v) + '" aria-label="' + n + ': ' + (v === null ? 'no release' : v + '%, ' + label) + '"><b>' + n + '</b><span><em aria-hidden="true">' + sym + '</em>' + (v === null ? '—' : v + '%') + '</span></div>';
     }).join('');
     const vals = DATA.map(d => d[1][m]);
     const met = vals.filter(v => v !== null && v >= 100).length;

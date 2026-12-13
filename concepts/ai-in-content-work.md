@@ -21,7 +21,7 @@ description: People own the design and the quality bar; AI speeds up production.
 
 ## Encode the standards, then generate
 
-AI drafts are only as good as the context they're given. I encode structure, terminology, style, and product context in reusable steering files, so each draft starts out following the standards.
+AI drafts are only as good as the context they're given. I encode structure, terminology, style, and product context in reusable steering files, so each draft starts out following the standards. Standards themselves belong in the repository as Markdown, where people can review them and AI can read them. See [UX content standards as code](/case-studies/ux-standards-as-code/).
 
 ## Keep humans accountable for accuracy
 

@@ -6,7 +6,15 @@ time: 8 min
 lead: Leadership wanted AI in everyday content work, but nobody could say how far along we were. I defined what "using AI" meant for each content type, measured it every month across 15 solutions, and gave writers the tools to get there.
 description: How I defined, measured, and drove AI-assisted workflows across a 15-solution portfolio.
 scripts: [adoption-demo.js]
+result: In January, 4 solutions were at 0% adoption. By August, all 15 active solutions met or exceeded their goals.
 ---
+<p class="glance-title">At a glance</p>
+<div class="glance-box">
+<div><b>The problem</b><p>Leadership wanted AI in everyday content work, but adoption was uneven and nobody could say how far along the team was.</p></div>
+<div><b>What I did</b><p>Defined a maturity scale, set goals for each content type, tracked 15 solutions monthly, and built Kiro steering files to make AI drafting practical.</p></div>
+<div><b>The result</b><p>4 solutions at 0% in January; all 15 active solutions at or above goal by August, with human review in every workflow.</p></div>
+</div>
+
 <dl class="facts">
 <div><dt>My role</dt><dd>Manager · designer and owner of the framework</dd></div>
 <div><dt>Timeline</dt><dd>January to August 2026, tracked monthly</dd></div>
@@ -14,7 +22,7 @@ scripts: [adoption-demo.js]
 <div><dt>Tools</dt><dd>Kiro steering files, GitLab, a shared tracker</dd></div>
 </dl>
 
-<div class="stats">
+<div class="stats dark">
 <div><b>4 → 0</b><span>solutions at 0% adoption, January to August</span></div>
 <div><b>15 / 15</b><span>active solutions met or beat their goals by August</span></div>
 <div><b>20+</b><span>content types covered by steering files</span></div>
@@ -41,14 +49,12 @@ Not just tool usage, but efficiency maturity: every content type moving toward A
 
 I defined five levels of AI maturity, each with a point value that reflects its efficiency gain. "Not required" is tracked but excluded from scoring, so a solution isn't penalized for a month with no release.
 
-<div class="scale">
-<div style="--w:4%"><em>0.0</em><b>Manual</b>A person creates everything from scratch.</div>
-<div style="--w:20%"><em>0.2</em><b>Traditional automation</b>Scripts handle layout, builds, publishing, and link checks.</div>
-<div style="--w:50%"><em>0.5</em><b>AI-assisted</b>A person drafts; AI helps with grammar, snippets, and merge conflicts.</div>
-<div style="--w:80%"><em>0.8</em><b>AI-generated, human review</b>AI drafts; a writer reviews for accuracy, consistency, and tone.</div>
-<div style="--w:100%"><em>1.0</em><b>Autonomous</b>AI runs and corrects itself in low-risk, high-volume areas only.</div>
-<div style="--w:0%"><em>excluded</em><b>Not required</b>No scheduled doc release this month.</div>
-</div>
+<figure class="fig">
+<div class="fig-scroll"><img src="/assets/diagrams/ai-maturity-staircase.svg" width="800" height="352" loading="lazy" alt="Five levels rise from left to right: Manual, 0 points; Traditional automation, 0.2; AI-assisted, 0.5; AI-generated with human review, 0.8, highlighted as the target for most content; and Autonomous, 1.0. Not required is excluded from scoring."></div>
+<figcaption><b>Figure 1.</b> The maturity scale. AI-generated with human review is the target for most content types.</figcaption>
+</figure>
+
+<div class="takeaway"><p><span class="tk">KEY TAKEAWAY</span>Asking "are you using AI?" doesn't tell you anything. <strong>Defining maturity levels for each content type turns AI adoption into something you can measure.</strong></p></div>
 
 ## Step 3. Map the work into focus areas
 
@@ -82,6 +88,11 @@ Writers stayed accountable for accuracy. AI did the drafting; people did the rev
 
 A month-over-month view turned the tracker into a shared target. Each month I reviewed which solutions had moved and which were stuck, and focused support where it was needed.
 
+<figure class="fig">
+<div class="fig-scroll"><img src="/assets/diagrams/ai-adoption-trend.svg" width="800" height="320" loading="lazy" alt="Line chart. The share of active solutions at or above goal rose from 21 percent in January to 100 percent in August. Solutions at 0 percent fell from 4 in January to 0 by May. Illustrative values; the January and August outcomes match the real results."></div>
+<figcaption><b>Figure 2.</b> Share of active solutions at or above goal, January to August. Intermediate months are illustrative; January and August match the real results.</figcaption>
+</figure>
+
 **Try it:** drag the slider or press play to watch the portfolio move from January to August.
 
 {% include adoption-heatmap.html %}
@@ -92,6 +103,10 @@ A month-over-month view turned the tracker into a shared target. Each month I re
 <span class="callout-title">Outcome</span>
 In January, **4 solutions were at 0%**. By August, **all 15 active solutions met or exceeded their adoption goals**. Release notes, solution overviews, and install guides moved to AI-drafted, human-reviewed content as the standard way of working.
 </div>
+
+<div class="takeaway"><p><span class="tk">KEY TAKEAWAY</span>Measurement didn't change behavior by itself. <strong>Pairing a visible goal with tools that made the goal reachable is what moved the portfolio.</strong></p></div>
+
+<blockquote class="quote"><p>Derika embodies the concept of continuous improvement… a willingness to deliver content differently to ensure that we are delivering content in ways that will be meaningful to the audiences we're looking to engage.</p><footer><b>Product Manager</b> · performance review feedback</footer></blockquote>
 
 - **A shared definition of progress.** "How far along are we?" now had a number, for every solution and content type.
 - **Fair, specific goals.** Goals for each focus area kept the targets realistic and meaningful.
@@ -106,4 +121,5 @@ In January, **4 solutions were at 0%**. By August, **all 15 active solutions met
 ## Related
 
 - [How I use AI in content work](/concepts/ai-in-content-work/)
+- [UX content standards as code](/case-studies/ux-standards-as-code/)
 - [Results reference](/reference/results/)

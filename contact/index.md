@@ -2,11 +2,11 @@
 section: contact
 title: Contact
 type: Support
-lead: I'm looking for Senior Manager or Director roles in technical education, documentation, and content enablement, in the Austin area or remote.
+lead: I'm looking for executive and C-suite roles in content management, content enablement, and content strategy, in the Austin area or remote.
 description: How to reach me.
 ---
 <div class="contact-card" markdown="1">
-If your team needs onboarding that ramps people up, documentation that scales, or a practical AI content strategy, let's talk.
+If your organization needs a content strategy that drives adoption, enablement that ramps people up, documentation that scales, or a practical AI content operation, let's talk.
 
 <div class="btns"><a class="btn btn-dark" href="mailto:chiaderika@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/derikachiagoni">LinkedIn</a><a class="btn" href="/assets/files/DerikaChia_Resume_2026.pdf">Résumé (PDF)</a></div>
 

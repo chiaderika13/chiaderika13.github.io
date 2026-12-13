@@ -2,6 +2,7 @@
 section: projects
 title: "Delivering under pressure"
 type: Project brief
+result: A month of work delivered in one week, and a full doc set published in under 48 hours.
 time: 2 min
 lead: Twice, the timeline collapsed. Clear requirements, templates, and tight coordination got us through.
 description: A month of work in one week, and a full doc set published in under 48 hours.
@@ -16,6 +17,12 @@ Two urgent requests: a client needed preview documentation in **one week** for w
 - **For the doc site move:** cleaned up the existing content, created versions in GitLab, and published to the public site.
 
 ## The result
+
+<div class="compare" role="group" aria-label="Typical timeline vs. delivered">
+<p class="cmp-title">Typical timeline vs. delivered</p>
+<div class="cmp-row"><span class="lab">Preview docs, typical timeline</span><div class="cmp-bar" aria-hidden="true"><i style="width:100%"></i></div><span class="val">4 weeks</span></div>
+<div class="cmp-row after"><span class="lab">Preview docs, delivered</span><div class="cmp-bar" aria-hidden="true"><i style="width:25%"></i></div><span class="val">1 week</span></div>
+</div>
 
 <div class="callout result" markdown="1">
 <span class="callout-title">Result</span>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Career timeline, 1996 to 2026</title>
+<desc id="d">Timeline: textbook project editor at Holt, Rinehart and Winston, 1996 to 1999; high school math teacher, 2001 to 2004; technical trainer at Micron, 2004 to 2009; training and documentation at Digital Signal Corporation, 2013 to 2015; documentation lead at FireEye, 2016 to 2019; content leader at Appian, 2019 to 2026.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6475"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3501a"/></marker></defs>
+<rect width="800" height="240" rx="16" fill="#fbfaf7"/>
+<line x1="40.0" y1="148" x2="40.0" y2="154" stroke="#5b6475" stroke-width="1.5"/>
+<text x="40.0" y="172" font-size="12" fill="#5b6475" font-weight="400" text-anchor="middle">1996</text>
+<line x1="161.7" y1="148" x2="161.7" y2="154" stroke="#5b6475" stroke-width="1.5"/>
+<text x="161.66666666666669" y="172" font-size="12" fill="#5b6475" font-weight="400" text-anchor="middle">2001</text>
+<line x1="283.3" y1="148" x2="283.3" y2="154" stroke="#5b6475" stroke-width="1.5"/>
+<text x="283.33333333333337" y="172" font-size="12" fill="#5b6475" font-weight="400" text-anchor="middle">2006</text>
+<line x1="405.0" y1="148" x2="405.0" y2="154" stroke="#5b6475" stroke-width="1.5"/>
+<text x="405.0" y="172" font-size="12" fill="#5b6475" font-weight="400" text-anchor="middle">2011</text>
+<line x1="526.7" y1="148" x2="526.7" y2="154" stroke="#5b6475" stroke-width="1.5"/>
+<text x="526.6666666666667" y="172" font-size="12" fill="#5b6475" font-weight="400" text-anchor="middle">2016</text>
+<line x1="648.3" y1="148" x2="648.3" y2="154" stroke="#5b6475" stroke-width="1.5"/>
+<text x="648.3333333333334" y="172" font-size="12" fill="#5b6475" font-weight="400" text-anchor="middle">2021</text>
+<line x1="770.0" y1="148" x2="770.0" y2="154" stroke="#5b6475" stroke-width="1.5"/>
+<text x="770.0" y="172" font-size="12" fill="#5b6475" font-weight="400" text-anchor="middle">2026</text>
+<line x1="40" y1="148" x2="770" y2="148" stroke="#d6cfc2" stroke-width="2"/>
+<rect x="40.0" y="140" width="73.0" height="16" rx="8" fill="#1d6a62"/>
+<line x1="76.5" y1="120" x2="76.5" y2="138" stroke="#1d6a62" stroke-width="1.5"/>
+<text x="76.5" y="98" font-size="13" fill="#1c2a44" font-weight="700" text-anchor="middle">Textbook editor</text>
+<text x="76.5" y="114" font-size="11.5" fill="#5b6475" font-weight="400" text-anchor="middle">Holt, Rinehart &amp; Winston</text>
+<rect x="161.7" y="140" width="73.0" height="16" rx="8" fill="#1d6a62"/>
+<line x1="198.2" y1="76" x2="198.2" y2="138" stroke="#1d6a62" stroke-width="1.5"/>
+<text x="198.16666666666669" y="54" font-size="13" fill="#1c2a44" font-weight="700" text-anchor="middle">Math teacher</text>
+<text x="198.16666666666669" y="70" font-size="11.5" fill="#5b6475" font-weight="400" text-anchor="middle">Fauquier High School</text>
+<rect x="234.7" y="140" width="121.7" height="16" rx="8" fill="#7a4f00"/>
+<line x1="295.5" y1="120" x2="295.5" y2="138" stroke="#7a4f00" stroke-width="1.5"/>
+<text x="295.5" y="98" font-size="13" fill="#1c2a44" font-weight="700" text-anchor="middle">Technical trainer</text>
+<text x="295.5" y="114" font-size="11.5" fill="#5b6475" font-weight="400" text-anchor="middle">Micron</text>
+<rect x="453.7" y="140" width="48.7" height="16" rx="8" fill="#44536b"/>
+<line x1="478.0" y1="76" x2="478.0" y2="138" stroke="#44536b" stroke-width="1.5"/>
+<text x="478.0" y="54" font-size="13" fill="#1c2a44" font-weight="700" text-anchor="middle">Training &amp; docs</text>
+<text x="478.0" y="70" font-size="11.5" fill="#5b6475" font-weight="400" text-anchor="middle">Digital Signal</text>
+<rect x="526.7" y="140" width="73.0" height="16" rx="8" fill="#44536b"/>
+<line x1="563.2" y1="120" x2="563.2" y2="138" stroke="#44536b" stroke-width="1.5"/>
+<text x="563.1666666666667" y="98" font-size="13" fill="#1c2a44" font-weight="700" text-anchor="middle">Documentation lead</text>
+<text x="563.1666666666667" y="114" font-size="11.5" fill="#5b6475" font-weight="400" text-anchor="middle">FireEye</text>
+<rect x="599.7" y="140" width="170.3" height="16" rx="8" fill="#b3501a"/>
+<line x1="684.8" y1="76" x2="684.8" y2="138" stroke="#b3501a" stroke-width="1.5"/>
+<text x="684.8333333333333" y="54" font-size="13" fill="#1c2a44" font-weight="700" text-anchor="middle">Content leader</text>
+<text x="684.8333333333333" y="70" font-size="11.5" fill="#5b6475" font-weight="400" text-anchor="middle">Appian</text>
+<rect x="40" y="208" width="14" height="14" rx="4" fill="#1d6a62"/>
+<text x="62" y="220" font-size="12.5" fill="#3f4859" font-weight="400" text-anchor="start">Education</text>
+<rect x="190" y="208" width="14" height="14" rx="4" fill="#7a4f00"/>
+<text x="212" y="220" font-size="12.5" fill="#3f4859" font-weight="400" text-anchor="start">Training</text>
+<rect x="340" y="208" width="14" height="14" rx="4" fill="#44536b"/>
+<text x="362" y="220" font-size="12.5" fill="#3f4859" font-weight="400" text-anchor="start">Documentation</text>
+<rect x="490" y="208" width="14" height="14" rx="4" fill="#b3501a"/>
+<text x="512" y="220" font-size="12.5" fill="#3f4859" font-weight="400" text-anchor="start">Leadership</text>
+</svg>

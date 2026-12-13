@@ -6,6 +6,11 @@ time: 4 min
 lead: My career, documented the way I'd document a product. One release per role, newest first.
 description: My work history, documented one release per role.
 ---
+<figure class="fig">
+<div class="fig-scroll"><img src="/assets/diagrams/career-timeline.svg" width="800" height="240" loading="lazy" alt="Timeline: textbook project editor, 1996 to 1999; high school math teacher, 2001 to 2004; technical trainer at Micron, 2004 to 2009; training and documentation at Digital Signal Corporation, 2013 to 2015; documentation lead at FireEye, 2016 to 2019; content leader at Appian, 2019 to 2026."></div>
+<figcaption><b>Figure 1.</b> Thirty years across education, training, documentation, and leadership.</figcaption>
+</figure>
+
 ## <span class="ver now">v6.0</span> Appian
 
 <p class="rel-meta">2019 – 2026 · McLean, VA (remote) · Manager, Information Development (2024–2026) · Technical Mentor (Manager) (2022–2024) · Senior Information Developer (2019–2022)</p>

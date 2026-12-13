@@ -6,10 +6,10 @@ time: 2 min
 lead: Pick the path that matches the role you're hiring for. Each one takes about five minutes.
 description: A five-minute path to what matters most for your role.
 ---
-## Hiring a documentation or content leader
+## Hiring a content executive or leader
 
 <div class="steps">
-<a href="/concepts/approach/"><div><b>How I approach content problems</b><span>Four principles I apply to every docs, training, and enablement project.</span></div><i>3 min</i></a>
+<a href="/concepts/approach/"><div><b>How I approach content problems</b><span>Five principles I apply to every content, training, and enablement program.</span></div><i>3 min</i></a>
 <a href="/projects/ten-releases-in-sixty-days/"><div><b>10 releases in 60 days with 2 writers</b><span>How I planned capacity when release volume jumped 67%.</span></div><i>2 min</i></a>
 <a href="/reference/results/"><div><b>Results reference</b><span>Measured outcomes from programs I've led.</span></div><i>2 min</i></a>
 </div>
@@ -19,6 +19,7 @@ description: A five-minute path to what matters most for your role.
 <div class="steps">
 <a href="/concepts/ai-in-content-work/"><div><b>How I use AI in content work</b><span>People own the design and the quality bar; AI speeds up production.</span></div><i>4 min</i></a>
 <a href="/case-studies/ai-adoption-framework/"><div><b>AI adoption: from 0% to every goal met</b><span>A maturity model, a monthly tracker, and steering files across 15 solutions.</span></div><i>8 min</i></a>
+<a href="/case-studies/ux-standards-as-code/"><div><b>UX content standards as code</b><span>A steering file that turns approved consults into traceable standards updates.</span></div><i>7 min</i></a>
 </div>
 
 ## Hiring for enablement, onboarding, or training

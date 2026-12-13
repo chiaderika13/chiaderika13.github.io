@@ -2,6 +2,7 @@
 section: projects
 title: "Single-source content framework"
 type: Project brief
+result: Documentation development time cut by more than 50%, recognized with a 2022 Impact Award.
 time: 2 min
 lead: Three financial services solutions shared most of their content, but it lived in three repositories and was maintained by copying and pasting. I led the effort to single-source it.
 description: Variable-based content and conditional publishing that cut development time by more than half.
@@ -17,6 +18,14 @@ Every update had to be made three times. Copy-and-paste was slow, error-prone, a
 - Led and coordinated the implementation across the full suite, and rolled up my sleeves on the content to make the release date.
 
 ## The result
+
+<div class="compare" role="group" aria-label="Before and after single-sourcing">
+<p class="cmp-title">Before and after single-sourcing</p>
+<div class="cmp-row"><span class="lab">Development time, before</span><div class="cmp-bar" aria-hidden="true"><i style="width:100%"></i></div><span class="val">100%</span></div>
+<div class="cmp-row after"><span class="lab">Development time, after</span><div class="cmp-bar" aria-hidden="true"><i style="width:48%"></i></div><span class="val">< 50%</span></div>
+<div class="cmp-row"><span class="lab">Repositories to update per change, before</span><div class="cmp-bar" aria-hidden="true"><i style="width:100%"></i></div><span class="val">3</span></div>
+<div class="cmp-row after"><span class="lab">Repositories to update per change, after</span><div class="cmp-bar" aria-hidden="true"><i style="width:33%"></i></div><span class="val">1</span></div>
+</div>
 
 <div class="callout result" markdown="1">
 <span class="callout-title">Result</span>
