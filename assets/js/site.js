@@ -118,6 +118,6 @@
     if (!msg) return;
     msg.textContent = b.dataset.h === 'yes'
       ? 'Glad it helped. The best next step is a conversation: chiaderika@gmail.com'
-      : "Thanks for the feedback. I'm always revising. Tell me what was missing: chiaderika@gmail.com";
+      : "Thanks for the feedback! I'm always revising. Tell me what was missing or the error @ [chiaderika@gmail.com](mailto:chiaderika@gmail.com).";
   }));
 }
