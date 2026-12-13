@@ -553,3 +553,29 @@ select.s-prog{background:var(--clay-soft);border-color:#e3b596}
 .prose a.btn-dark,.prose a.btn-dark:hover{color:#fff}
 .prose a.talk-btn{color:var(--navy)}
 [data-scroll-focus]:focus-visible{outline:3px solid var(--orange-ink);outline-offset:2px}
+
+/* Feedback form (Contact page) */
+.helpful button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.fb{margin-top:16px;padding:20px;border-radius:14px;background:#fff;border:1px solid #d6cfc2;box-shadow:0 8px 22px -16px rgba(28,42,68,.28)}
+.fb[hidden]{display:none}
+.fb-title{font:600 1.05rem var(--head);color:var(--navy);margin:0 0 12px}
+.fb fieldset{border:none;margin:0 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.fb legend{font:600 .92rem var(--sans);color:var(--navy);margin-bottom:8px;padding:0}
+.fb-chips label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line2);border-radius:999px;font-size:.88rem;color:var(--navy);cursor:pointer;background:var(--surface)}
+.fb-chips label:has(input:checked){background:var(--k-soft);border-color:var(--k)}
+.fb-chips input{width:18px;height:18px;accent-color:var(--orange-ink);margin:0}
+.fb-chips label:has(input:focus-visible){outline:3px solid var(--orange-ink);outline-offset:2px}
+.fb-label{display:block;font:600 .92rem var(--sans);color:var(--navy);margin:4px 0 4px}
+.fb-label .req,.fb-label .opt{font-weight:400;color:var(--muted)}
+.fb-hint{font-size:.84rem;color:var(--muted);margin:0 0 8px}
+.fb textarea,.fb input[type=email]{width:100%;font:16px/1.5 var(--sans);color:var(--navy);border:1px solid var(--line2);border-radius:10px;padding:10px 12px;background:#fff}
+.fb textarea{resize:vertical;min-height:120px}
+.fb input[type=email]{min-height:44px;margin-bottom:14px}
+.fb textarea[aria-invalid="true"]{border-color:#b33a2e;box-shadow:0 0 0 2px #f9e5e2}
+.fb-err{color:#a3302a;font-size:.86rem;font-weight:600;margin:6px 0 10px;min-height:1px}
+.fb-err:empty{margin:0 0 10px}
+.fb-actions{display:flex;flex-wrap:wrap;gap:10px}
+.fb-note{font-size:.8rem;color:var(--muted);margin:12px 0 0}
+.fb-trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.fb-done:not(:empty){margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--green-soft);border-left:4px solid var(--green);color:var(--navy);font-size:.95rem}
+.fb-done:focus{outline:none}
