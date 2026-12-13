@@ -1,6 +1,6 @@
 ---
 section: projects
-title: "Delivering Under Pressure"
+title: "Delivering under pressure"
 type: Project brief
 result: A month of work delivered in one week, and a full doc set published in under 48 hours.
 time: 2 min
