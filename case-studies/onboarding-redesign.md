@@ -77,7 +77,7 @@ I designed the structure, the learning model, and the requirements. The AI handl
 <div class="mini"><b>Introduction</b>Why the plan exists, how it's organized, and how to track status.</div>
 <div class="mini hl"><b>Start Here</b>The end-to-end process, a flow diagram, and the tools and people for each step.</div>
 <div class="mini"><b>Phase tabs</b>Week 1 · Days 2–30 · Days 31–90, each a set of ordered modules.</div>
-<div class="mini"><b>Modules</b>Title · status · Learn · Assess · Answer Key.</div>
+<div class="mini"><b>Modules</b>Title · Status · Learn · Assess · Answer Key.</div>
 </div>
 
 **Try it:** change a module's status or open a knowledge check.
@@ -93,7 +93,7 @@ I designed the structure, the learning model, and the requirements. The AI handl
 
 <div class="callout tip" markdown="1">
 <span class="callout-title">How I'd measure it</span>
-<ul>Days to merged first bug fix or draft</ul><ul>Blocked or re-requested access tickets</ul><ul>Knowledge-check scores by onboarding phase</ul><ul>new-hire confidence at days 5, 30, and 90 </ul><ul>Manager time spent on onboarding questions</ul>
+<br>Days to merged first bug fix or draft</br><br>Blocked or re-requested access tickets</br><br>Knowledge-check scores by onboarding phase</br><br>New-hire confidence at days 5, 30, and 90 </br><br>Manager time spent on onboarding questions</br>
 </div>
 
 <blockquote class="quote"><p>She consistently demonstrates patience and a willingness to guide and help with documentation updates… one-on-one guidance beyond the initial training provided.</p><footer><b>Information Developer</b> · performance review feedback</footer></blockquote>
