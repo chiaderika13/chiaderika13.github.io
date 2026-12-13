@@ -112,12 +112,77 @@
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
   if (top) top.addEventListener('click', () => { scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); const m = document.getElementById('main'); if (m) { m.setAttribute('tabindex', '-1'); m.focus({ preventScroll: true }); } });
 
-  /* ----- was this helpful ----- */
+  /* ----- was this helpful + feedback form ----- */
   const msg = document.getElementById('hmsg');
-  document.querySelectorAll('[data-h]').forEach(b => b.addEventListener('click', () => {
-    if (!msg) return;
-    msg.textContent = b.dataset.h === 'yes'
-      ? 'Glad it helped. The best next step is a conversation: chiaderika@gmail.com'
-      : "Thanks for the feedback! I'm always revising. Tell me what was missing or the error @ [chiaderika@gmail.com](mailto:chiaderika@gmail.com).";
+  const form = document.getElementById('fbForm');
+  const done = document.getElementById('fbDone');
+  const hBtns = [...document.querySelectorAll('[data-h]')];
+  const showForm = open => {
+    if (!form) return;
+    form.hidden = !open;
+    const no = document.querySelector('[data-h="no"]');
+    if (no) no.setAttribute('aria-expanded', String(open));
+  };
+  hBtns.forEach(b => b.addEventListener('click', () => {
+    hBtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    if (done) done.textContent = '';
+    if (b.dataset.h === 'yes') {
+      showForm(false);
+      if (msg) msg.textContent = 'Glad it helped. The best next step is a conversation: chiaderika@gmail.com';
+    } else {
+      if (msg) msg.textContent = "Thanks for being honest. One quick question so I can improve it:";
+      showForm(true);
+      const t = document.getElementById('fbText'); if (t) t.focus();
+    }
   }));
+  if (form) {
+    const text = document.getElementById('fbText');
+    const err = document.getElementById('fbErr');
+    const email = document.getElementById('fbEmail');
+    const clearErr = () => { err.textContent = ''; text.removeAttribute('aria-invalid'); };
+    text.addEventListener('input', clearErr);
+    document.getElementById('fbCancel').addEventListener('click', () => {
+      showForm(false); form.reset(); clearErr();
+      hBtns.forEach(x => x.setAttribute('aria-pressed', 'false'));
+      if (msg) msg.textContent = '';
+      const no = document.querySelector('[data-h="no"]'); if (no) no.focus();
+    });
+    const finish = note => {
+      form.reset(); showForm(false);
+      if (msg) msg.textContent = '';
+      done.textContent = note;
+      done.setAttribute('tabindex', '-1'); done.focus();
+    };
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (!text.value.trim()) {
+        err.textContent = 'Please tell me what you were hoping to find before you send.';
+        text.setAttribute('aria-invalid', 'true'); text.focus(); return;
+      }
+      if (email.value && !email.checkValidity()) {
+        err.textContent = 'That email address doesn\'t look right. Check it, or leave it blank.';
+        email.focus(); return;
+      }
+      if (form.querySelector('.fb-trap').value) return;
+      const topics = [...form.querySelectorAll('input[name="topics"]:checked')].map(c => c.value);
+      const endpoint = (form.dataset.endpoint || '').trim();
+      const mailto = () => {
+        const body = [
+          'What got in the way: ' + (topics.length ? topics.join('; ') : 'not specified'),
+          '', 'Feedback:', text.value.trim(), '',
+          'Reply to: ' + (email.value || 'not provided'),
+          'Page: ' + location.href
+        ].join('\n');
+        location.href = 'mailto:' + form.dataset.email + '?subject=' + encodeURIComponent('Site feedback: derikachia.com') + '&body=' + encodeURIComponent(body);
+        finish('Your email app should open with your feedback filled in. Just press send. If nothing opened, email chiaderika@gmail.com. Thank you!');
+      };
+      if (!endpoint) { mailto(); return; }
+      const data = new FormData(form);
+      data.set('topics', topics.join('; '));
+      data.set('page', location.href);
+      fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+        .then(r => { if (!r.ok) throw new Error(); finish('Thank you. Your feedback was sent, and I read every response.'); })
+        .catch(mailto);
+    });
+  }
 }
