@@ -1,6 +1,6 @@
 ---
 section: projects
-title: "Delivering under pressure"
+title: "Delivering Under Pressure"
 type: Project brief
 result: A month of work delivered in one week, and a full doc set published in under 48 hours.
 time: 2 min
@@ -13,8 +13,8 @@ Two urgent requests: a client needed preview documentation in **one week** for w
 
 ## What I did
 
-- **For the preview docs:** led three teams, defined requirements, created content templates, tracked every deliverable, and wrote and refactored content myself.
-- **For the doc site move:** cleaned up the existing content, created versions in GitLab, and published to the public site.
+- **For the preview docs:** Led three teams, defined requirements, created content templates, tracked every deliverable, and wrote and refactored content myself.
+- **For the doc site move:** Cleaned up the existing content, created versions in GitLab, and published to the public site.
 
 ## The result
 
