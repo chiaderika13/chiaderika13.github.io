@@ -4,7 +4,7 @@ title: "Developer conference speaker program"
 type: Project brief
 result: External presenters rated their experience 4.7 out of 5.
 time: 2 min
-lead: I co-led the developer-driven session program at our annual developer conference from 2024 to 2026, from the call for proposals to the day of delivery.
+lead: I co-led the developer-led speaker session program at our annual developer conference from 2024 to 2026, from the initial call for proposals to the session delivery.
 description: Coaching external presenters from call for proposals to the stage.
 ---
 ## The problem
