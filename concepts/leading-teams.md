@@ -4,7 +4,7 @@ title: How I lead content teams
 type: Concept
 time: 4 min
 lead: I lead like a teacher. I make room for others to grow, lead, and be seen, and I hold the team and myself to high delivery standards.
-description: Leading like a teacher, from hiring and onboarding to delivery under pressure.
+description: Leading like a teacher—from hiring and onboarding to delivery under pressure.
 ---
 <div class="stats dark">
 <div><b>4</b><span>writers hired and onboarded with no recruiter assigned</span></div>
