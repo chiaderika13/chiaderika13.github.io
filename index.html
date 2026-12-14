@@ -2,36 +2,108 @@
 layout: default
 home: true
 title: Home
-description: Derika Chia builds the programs, teams, and AI workflows that help people learn complex software and do the work well. Portfolio, written as documentation.
+description: The portfolio of Derika Chia, a content strategy and enablement leader seeking an executive role. Built as a documentation site for hiring teams.
 ---
-<div class="home">
+<style>
+.hv .hero{padding-bottom:32px;gap:48px}.hv .hero .profile{max-width:380px;justify-self:end}
+.hv .hero h1{font-size:clamp(1.9rem,3.3vw,2.6rem);line-height:1.1;margin-bottom:.4em}
+.hv .hero h1 span{color:var(--clay)}
+.readme{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:0 0 8px}
+.readme-bar{display:flex;align-items:center;gap:10px;padding:12px 20px;background:var(--navy);color:#e8ebf2;font:500 .85rem var(--mono)}
+.readme-bar b{color:#f6b93b;font-weight:500}
+.readme-intro{margin:0;padding:16px 24px 0;color:var(--ink-2)}
+.readme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.readme-grid > div{padding:22px 24px;border-right:1px solid var(--line)}
+.readme-grid > div:last-child{border-right:none}
+.readme h2{font:600 .78rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--clay);margin:0 0 10px}
+.readme p{margin:0;color:var(--ink-2);font-size:.97rem}
+.readme ol{margin:0;padding-left:1.2em;color:var(--ink-2);font-size:.97rem}
+.readme li{margin-bottom:6px}
+.readme kbd{font:12px var(--mono);border:1px solid var(--line2);border-radius:5px;padding:1px 6px;background:var(--bg)}
+@media(max-width:900px){.readme-grid{grid-template-columns:1fr}.readme-grid > div{border-right:none;border-bottom:1px solid var(--line)}.readme-grid > div:last-child{border-bottom:none}}
+.map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.map{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.map{grid-template-columns:1fr}}
+.map a{display:block;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--k-fill);border-radius:12px;text-decoration:none;color:var(--ink-2)}
+.map a:hover{box-shadow:0 14px 30px -24px rgba(28,42,68,.6)}
+.map b{display:block;font:600 1.02rem var(--head);color:var(--navy)}
+.map em{display:block;font:500 .78rem var(--mono);font-style:normal;color:var(--k);margin:2px 0 6px}
+.map span{font-size:.9rem;line-height:1.45}
+.fcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.fcs{grid-template-columns:1fr}}
+.fcs a{display:flex;flex-direction:column;gap:6px;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink-2);font-size:.92rem}
+.fcs a b{font:600 1.02rem/1.3 var(--head);color:var(--navy)}
+.fcs a i{font:600 .85rem var(--sans);font-style:normal;color:var(--clay);margin-top:auto}
+@media(max-width:900px){.hv .hero .profile{order:-1;display:grid;grid-template-columns:96px 1fr;align-items:center;max-width:none;border-radius:14px}.hv .hero .profile-photo{aspect-ratio:1;height:100%}.hv .hero .profile-photo::after{display:none}.hv .hero .profile pre{display:none}}
+.band-intro{margin:-8px 0 18px;color:var(--ink-2);max-width:70ch}
+.inside{margin:24px calc(50% - 50vw) 0;padding:56px calc(50vw - 50%);background:#e8ecf3;border-top:1px solid #d5dbe6;border-bottom:1px solid #d5dbe6}
+.inside-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:48px;align-items:start}
+.inside-copy h2{font-size:clamp(1.4rem,2.4vw,1.8rem);margin:0 0 12px}
+.inside-copy p{color:var(--ink-2);margin:0 0 14px}
+.inside-copy .btn{margin-top:4px}
+.map2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.map2 a{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;padding:16px 18px;background:var(--surface);border:1px solid #d5dbe6;border-left:4px solid var(--k-fill);border-radius:12px;text-decoration:none;color:var(--ink-2)}
+.map2 a:hover{box-shadow:0 14px 30px -24px rgba(28,42,68,.6)}
+.map2 .ib{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--k-soft);color:var(--k)}
+.map2 b{display:block;font:600 1.02rem var(--head);color:var(--navy)}
+.map2 em{display:block;font:500 .76rem var(--mono);font-style:normal;color:var(--k);margin:1px 0 4px}
+.map2 span{font-size:.88rem;line-height:1.45}
+.inside + .band{border-top:none}
+@media(max-width:980px){.inside-grid{grid-template-columns:1fr;gap:20px}}
+@media(max-width:620px){.map2{grid-template-columns:1fr}}
+</style>
+<div class="home hv">
 <div class="home-in">
 
 <section class="hero">
   <div>
-    <div class="eyebrow">Content Strategy, Enablement &amp; Management Leader</div>
-    <h2>I build enablement tools and teams that empower users <span class="h2">to understand their work and gain the knowledge and tools they need to carry it out.</span></h2>
-    <p class="lead">For 30 years, I've moved between the classroom, the training room, and the documentation team. Today, I set content strategy, lead writing teams, design enablement programs, and build AI workflows with human review that help customers and partners adopt complex enterprise software.</p>
-    <p class="lead" style="font-size:1rem">This portfolio is written as documentation. If it's easy to find your way around, that's my work speaking for itself.</p>
+    <div class="eyebrow">Portfolio · Executive content leadership</div>
+    <h1>I'm Derika Chia. I lead content strategy, enablement, and <span>AI&#8209;powered content operations.</span></h1>
+    <p class="lead">This site shows hiring teams how I work, through case studies, project briefs, and measured results, so you can decide quickly whether we should talk.</p>
     <div class="btns">
-      <a class="btn btn-dark" href="{{ '/start/quick-start/' | relative_url }}">Quick start for hiring managers</a>
-      <a class="btn" href="{{ '/case-studies/' | relative_url }}">Read the case studies</a>
+      <a class="btn btn-dark" href="{{ '/start/quick-start/' | relative_url }}">Start with the quick start</a>
+      <a class="btn" href="{{ site.resume | relative_url }}">Download résumé (PDF)</a>
+      <a class="btn" href="{{ '/contact/' | relative_url }}">Contact me</a>
     </div>
   </div>
   <div class="profile">
     <div class="profile-photo"><img src="{{ '/assets/img/derika-chia.jpg' | relative_url }}" alt="Portrait of Derika Chia, smiling, in a black blazer and orange blouse against a warm gray wall" width="800" height="720"></div>
     <div class="profile-body">
       <b>Derika Chia</b>
-      <span>Round Rock, Texas · Open to work · Open to remote</span>
+      <span>Round Rock, Texas · Open to remote</span>
 <pre><span class="k">seeking</span>: <span class="s">Executive &amp; C-suite content roles</span>
-<span class="k">leads_like</span>: <span class="s">a teacher</span>
 <span class="k">status</span>: <span class="v">available</span>  <span class="c"># let's talk</span></pre>
+    </div>
+  </div>
+</section>
+
+<section class="readme" aria-labelledby="h-readme">
+  <div class="readme-bar"><b>README.md</b> · <span id="h-readme">About this site</span></div>
+  <p class="readme-intro">A quick orientation to what this site is, who it's written for, and how to find what you need.</p>
+  <div class="readme-grid">
+    <div><h2>Why it exists</h2><p>To show, not just tell, how I build content programs and lead teams. The site itself is a working example: a documentation portal I planned, wrote, and keep up to date.</p></div>
+    <div><h2>Who it's for</h2><p>Recruiters, hiring managers, and executives filling roles in content strategy, content enablement, and content management, from director to C&#8209;suite.</p></div>
+    <div><h2>How to use it</h2><ol><li>New here? Open the <a href="{{ '/start/quick-start/' | relative_url }}">quick start</a> and pick your role.</li><li>Browse sections from the top menu.</li><li>Press <kbd>/</kbd> to search, like any docs site.</li></ol></div>
+  </div>
+</section>
+
+<section class="inside" aria-labelledby="h-map">
+  <div class="inside-grid">
+    <div class="inside-copy">
+      <h2 id="h-map">What's inside</h2>
+      <p>Six sections, organized like a product documentation portal, so you can go straight to the kind of evidence you need.</p>
+      <a class="btn" href="{{ '/start/quick-start/' | relative_url }}">Not sure where to start?</a>
+    </div>
+    <div class="map2">
+    {% for s in site.data.nav %}<a data-sec="{{ s.key }}" href="{{ s.url | relative_url }}"><span class="ib"><i class="ico ico-{{ s.icon }}" aria-hidden="true"></i></span><div><b>{{ s.title }}</b><em>{% case s.key %}{% when 'start' %}The summary{% when 'concepts' %}How I think{% when 'case-studies' %}Deep dives{% when 'projects' %}Short briefs{% when 'reference' %}Résumé details{% when 'contact' %}Get in touch{% endcase %}{% if s.pages.size > 0 %} · {{ s.pages.size }} topics{% endif %}</em><span>{{ s.description }}</span></div></a>
+    {% endfor %}
     </div>
   </div>
 </section>
 
 <section class="band" aria-labelledby="h-results">
   <div class="band-head"><h2 id="h-results">Results at a glance</h2><a href="{{ '/reference/results/' | relative_url }}">Full results reference →</a></div>
+  <p class="band-intro">Four measured outcomes from programs I led, so you can see the scale and impact of my work before reading the details.</p>
   <div class="stats dark">
     <div><b>15 / 15</b><span>Solutions met or beat their AI adoption goals, up from 4 at 0%</span></div>
     <div><b>5 → 20</b><span>Products in the documentation portfolio I owned</span></div>
@@ -42,54 +114,10 @@ description: Derika Chia builds the programs, teams, and AI workflows that help 
 
 <section class="band" aria-labelledby="h-feat">
   <div class="band-head"><h2 id="h-feat">Featured case studies</h2><a href="{{ '/case-studies/' | relative_url }}">All case studies →</a></div>
-  <div class="feature">
-    <a class="feat dark" href="{{ '/case-studies/ai-adoption-framework/' | relative_url }}">
-      <span class="kind">Case study · AI content operations</span>
-      <h3>AI adoption: from 0% to every goal met</h3>
-      <p>How I defined what "using AI" means for each content type, measured it monthly across 15 solutions, and gave writers the steering files to get there.</p>
-      <div class="big"><div><b>4 → 0</b>solutions at 0%</div><div><b>15 / 15</b>goals met by August</div></div>
-      <span class="go">Read the case study →</span>
-    </a>
-    <a class="feat" href="{{ '/case-studies/onboarding-redesign/' | relative_url }}">
-      <span class="kind">Case study · Onboarding &amp; enablement</span>
-      <h3>Redesigning onboarding from the learner's seat</h3>
-      <p>I diagnosed six gaps in a new-hire plan during my first week, then used AI to rebuild it as a phased learning path with knowledge checks and visible progress.</p>
-      <div class="big"><div><b>6</b>structural gaps fixed</div><div><b>1</b>session to a working draft</div></div>
-      <span class="go">Read the case study →</span>
-    </a>
-    <a class="feat" href="{{ '/case-studies/ux-standards-as-code/' | relative_url }}" style="grid-column:1 / -1">
-      <span class="kind">Case study · Content governance</span>
-      <h3>UX content standards as code: closing the loop</h3>
-      <p>Thirteen standards moved into Markdown, plus a steering file that turns approved consults into traceable standards updates and stops when nothing new is needed.</p>
-      <span class="go">Read the case study →</span>
-    </a>
-  </div>
-</section>
-
-<section class="band" aria-labelledby="h-how">
-  <div class="how">
-    <div>
-      <h2 id="h-how" style="font-size:clamp(1.4rem,2.4vw,1.8rem)">How I work</h2>
-      <p>Five principles shape every program I lead, from a single onboarding plan to a 20-product documentation portfolio. The fourth—making content findable and accessible—is the one most teams leave until the end.</p>
-      <a class="btn" href="{{ '/concepts/approach/' | relative_url }}">Read how I approach content problems</a>
-    </div>
-    <figure class="fig" style="margin:0"><div class="fig-scroll"><img src="{{ '/assets/diagrams/approach-cycle.svg' | relative_url }}" width="800" height="264" loading="lazy" alt="Five principles in sequence: experience it as the user; map process, tools, and people; design for learning; make it findable and accessible; scale it and measure it. Feedback from real users starts the next cycle."></div></figure>
-  </div>
-</section>
-
-<section class="band" aria-labelledby="h-browse">
-  <div class="band-head"><h2 id="h-browse">Browse the documentation</h2><a href="https://github.com/{{ site.repository }}">View the source on GitHub →</a></div>
-  <div class="sec-cards">
-    {% for s in site.data.nav %}<a class="sec-card" data-sec="{{ s.key }}" href="{{ s.url | relative_url }}"><span class="ib"><i class="ico ico-{{ s.icon }}" aria-hidden="true"></i></span><div><b>{{ s.title }}</b><span>{{ s.description }}</span>{% if s.pages.size > 0 %}<small>{{ s.pages.size }} topics</small>{% endif %}</div></a>
+  <p class="band-intro">Step-by-step accounts of real problems I solved, showing how I diagnose an issue, design the fix, and measure the result.</p>
+  <div class="fcs">
+    {% assign cs = site.data.nav | where: "key", "case-studies" | first %}{% for p in cs.pages %}<a href="{{ p.url | relative_url }}"><span class="kind" style="align-self:flex-start;margin:0">{{ p.time }} read</span><b>{{ p.title }}</b>{{ p.description }}<i>Read the case study →</i></a>
     {% endfor %}
-  </div>
-</section>
-
-<section class="band" aria-labelledby="h-said">
-  <div class="band-head"><h2 id="h-said">What colleagues say</h2><a href="{{ '/reference/recognition/' | relative_url }}">More recognition →</a></div>
-  <div class="hq">
-    <blockquote class="quote"><p>I trust Derika to always have the user and customer in mind when we are thinking through how best to teach someone about our solution.</p><footer><b>Product Manager</b> · performance review feedback</footer></blockquote>
-    <blockquote class="quote"><p>With only one week to complete a task that typically takes a month, she spearheaded the effort across three different teams… ensuring a successful and timely delivery.</p><footer><b>Product Manager</b> · peer recognition</footer></blockquote>
   </div>
 </section>
 
