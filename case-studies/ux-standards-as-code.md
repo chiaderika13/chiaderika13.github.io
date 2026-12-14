@@ -3,7 +3,7 @@ section: case-studies
 title: "UX Content Standards as Code: Closing the Loop"
 type: Case study
 time: 7 min
-lead: Teams made good UX content decisions in consults and code reviews every week, but those decisions rarely became standards. I moved our UX content standards into the repository as Markdown and built an AI workflow that turns finished consults into standards updates you can trace to their source.
+lead: Information Development teams made good UX content decisions in consults and code reviews every week, but those decisions rarely became standards. I moved our UX content standards into the repository as Markdown and built an AI workflow that turns finished consults into standards updates you can trace to their source.
 description: Turning scattered UX content decisions into versioned, traceable standards with Markdown and a Kiro steering file.
 scripts: [ux-standards-demo.js]
 result: 13 standards moved into the repository as Markdown, and every new rule traces back to the decision that created it.
@@ -12,13 +12,13 @@ result: 13 standards moved into the repository as Markdown, and every new rule t
 <p class="glance-title">At a glance</p>
 <div class="glance-box">
 <div><b>The problem</b><p>Good UX content decisions were made in consults and code reviews, but there was no established process to turn decisions into content  standards, so teams re-debated settled questions.</p></div>
-<div><b>What I did</b><p>Moved 13 standards into Markdown with one template, then built a Kiro steering file that checks approved consults against them and drafts traceable updates.</p></div>
+<div><b>What I did</b><p>Moved 13 standards into Markdown files, then built a Kiro steering file that checked approved string consults against the standards and drafted traceable updates.</p></div>
 <div><b>The result</b><p>Coverage checks stop needless pages, real gaps become new rules, and every update links back to its source decision.</p></div>
 </div>
 
 <dl class="facts">
 <div><dt>My role</dt><dd>Designer of the workflow and the steering file</dd></div>
-<div><dt>Partners</dt><dd>UX Design and Information Development</dd></div>
+<div><dt>Partners</dt><dd>UX Design and Information Development teams</dd></div>
 <div><dt>Scope</dt><dd>13 UX content standards · 3 consult formats</dd></div>
 <div><dt>Tools</dt><dd>Kiro, Markdown, GitLab, Google Docs</dd></div>
 </dl>
@@ -37,9 +37,9 @@ Product names, people, strings, and links in the examples are fictional. The wor
 
 ## Step 1. Define the problem
 
-UX content decisions happened in two places: **consult documents**, where writers and designers agreed on in-product strings, and **merge request discussions**, where final wording was debated in code review.
+UX content decisions happened in two places: **UX consult documents**, where technical writers and UX designers agreed on in-product strings, and **merge request discussions**, where final wording was debated in code review.
 
-Both produced good decisions with clear reasoning. But nothing turned those decisions into standards. The standards themselves lived in separate documents that were hard to search and harder to keep current.
+Both produced good decisions with clear reasoning. But no established process turned those decisions into standards. The standards themselves lived in separate documents that were hard to search and harder to keep current.
 
 <div class="callout" markdown="1">
 <span class="callout-title">The cost</span>
